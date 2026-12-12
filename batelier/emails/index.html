@@ -1,0 +1,1026 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Batelier · Les 3 emails en entier</title>
+<meta name="claude:search" content="Page portfolio qui présente en entier les trois emails marketing de Batelier, un café de quartier fictif : bienvenue, promo et newsletter. On fait défiler chaque email complet, en version ordinateur ou téléphone, avec les partis pris de design à côté. Fond bleu nuit, vagues et péniche, typographies Fraunces et DM Sans. Étude de cas de design d’emailing.">
+<link rel="icon" href="../logo/batelier-pastille-peniche.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:"Fraunces";src:url(../fonts/fraunces.woff2) format("woff2");font-weight:300 800;font-style:normal;font-display:swap}
+@font-face{font-family:"Fraunces";src:url(../fonts/fraunces-italic.woff2) format("woff2");font-weight:300 800;font-style:italic;font-display:swap}
+@font-face{font-family:"DM Sans";src:url(../fonts/dmsans.woff2) format("woff2");font-weight:400 700;font-style:normal;font-display:swap}
+.by a.back{display:inline-flex;align-items:center;gap:8px;font-weight:700;text-decoration:none;margin-right:18px}
+.by a.back:hover{text-decoration:underline;text-underline-offset:3px}
+</style>
+<style>
+/* VOICE  : un portfolio calme et soigné, qui laisse la place aux emails.
+   IDEA   : le carrousel « Au fil de l'eau » déroulé en page : chaque email est une escale.
+   PICTURE: les trois emails en éventail au-dessus de la ligne d'eau, la péniche qui passe.
+   COLOUR+TYPE: Bleu Seine dominant, crème, caramel en accent ; Fraunces + DM Sans (charte Batelier).
+   LAYOUT : une colonne de texte collante à gauche, l'email en entier à droite ; tout s'empile sur téléphone. */
+:root{--seine:#1F3A4D;--deep:#18303F;--creme:#F4ECDF;--caramel:#B5703A;--caramel-f:#9A5B2B;--encre:#2A1E17;--eau:#8FB8A8;--muted:rgba(244,236,223,.72);color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--seine);color:var(--creme);font:17px/1.55 'DM Sans',Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-variation-settings:'SOFT' 100,'opsz' 144;font-weight:700;margin:0;letter-spacing:-.01em;text-wrap:balance}
+h1 em,h2 em{font-style:italic;color:var(--caramel)}
+.kick{margin:0 0 18px;font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--eau)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,20px)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--eau);outline-offset:3px}
+
+/* Hero */
+.hero{position:relative;background:radial-gradient(1100px 700px at 70% 20%,#2C5371 0%,rgba(31,58,77,0) 70%),var(--seine);overflow:hidden}
+.hero-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:40px;align-items:end;padding-top:clamp(32px,5vw,72px);padding-bottom:0}
+.hero-in>div:first-child{padding-bottom:clamp(56px,6vw,96px)}
+.top{display:flex;justify-content:space-between;align-items:center;padding-top:28px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--creme);text-decoration:none;font:600 22px 'Fraunces',Georgia,serif;font-variation-settings:'SOFT' 100}
+.top .by{font-size:14px;color:var(--muted)} .top .by a{color:var(--creme)}
+.hero h1{font-size:clamp(46px,6.4vw,84px);line-height:.98}
+.hero .lead{margin:24px 0 0;max-width:30em;font-size:18px;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:32px}
+.chips a{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border:1.5px solid rgba(244,236,223,.5);border-radius:999px;color:var(--creme);text-decoration:none;font-weight:500;font-size:15px;transition:background .2s,border-color .2s}
+.chips a:hover{background:rgba(244,236,223,.1);border-color:var(--creme)}
+.fan{position:relative;aspect-ratio:16/11;width:100%}
+.card{position:absolute;bottom:-56px;width:44%;border-radius:14px;overflow:hidden;box-shadow:0 30px 60px rgba(8,20,28,.5),0 0 0 1px rgba(244,236,223,.12);transition:transform .35s ease}
+.card img{display:block;width:100%;height:auto}
+.c0{left:0;transform:rotate(-7deg);z-index:1} .c1{left:28%;bottom:-24px;z-index:3} .c2{right:0;transform:rotate(7deg);z-index:2}
+.card:hover{transform:translateY(-12px) rotate(0)}
+.water{position:relative;z-index:4;background:var(--deep);color:var(--creme);margin-top:-2px}
+.water .wave{position:absolute;left:0;top:-20px;width:100%;height:40px;color:var(--creme)}
+.water::before{content:"";position:absolute;left:0;right:0;top:-1px;height:21px;background:var(--seine);z-index:-1}
+.boat{position:absolute;left:max(5vw,20px);top:-58px;width:120px;animation:bob 4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(3px) rotate(-1deg)}}
+.water .line{height:1.5px;margin:0;border:0;background:repeating-linear-gradient(90deg,rgba(244,236,223,.18) 0 60px,rgba(244,236,223,.08) 60px 120px)}
+.water p.note{margin:0;padding:36px 0 44px;font-size:15px;color:var(--muted)}
+.water .wave2{display:block;width:100%;height:24px;color:rgba(244,236,223,.14);margin-bottom:-12px}
+
+/* Escales */
+.stop{padding:clamp(64px,8vw,120px) 0}
+.stop+.stop{border-top:1px solid rgba(244,236,223,.1)}
+.stop:nth-of-type(even){background:radial-gradient(900px 600px at 15% 10%,#25465C 0%,rgba(31,58,77,0) 70%)}
+.stop-in{max-width:1240px;margin:0 auto;padding:0 max(5vw,20px);display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:start}
+.side{position:sticky;top:40px}
+.side h2{font-size:clamp(36px,4vw,52px);line-height:1.02}
+.side .lead{margin:20px 0 0;color:var(--muted)}
+.subject{margin:24px 0 0;padding:14px 18px;border-radius:14px;background:rgba(244,236,223,.07);font-weight:500;font-size:15px;line-height:1.4}
+.subject span{display:block;margin-bottom:4px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--eau)}
+.pts{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:12px;font-size:15.5px;line-height:1.5}
+.pts li{position:relative;padding-left:26px}
+.pts li::before{content:"";position:absolute;left:2px;top:.55em;width:10px;height:10px;border-radius:50%;background:var(--caramel)}
+.switch{display:inline-flex;margin-top:32px;padding:4px;border-radius:999px;background:rgba(244,236,223,.1)}
+.switch button{min-height:44px;padding:0 22px;border:0;border-radius:999px;background:none;color:var(--creme);font:500 15px 'DM Sans',Arial,sans-serif;cursor:pointer}
+.switch button[aria-pressed=true]{background:var(--creme);color:var(--seine);font-weight:700}
+.stage{display:flex;justify-content:center}
+.stage[data-view=d] .v-m,.stage[data-view=m] .v-d{display:none}
+figure{margin:0}
+.win{width:min(100%,600px);border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 40px 90px rgba(8,20,28,.55),0 0 0 1px rgba(244,236,223,.14)}
+.bar{display:flex;align-items:center;gap:7px;height:40px;padding:0 16px;background:#E9DFCF;color:#7A6A5E;font-size:12.5px;font-weight:500}
+.bar i{width:11px;height:11px;border-radius:50%;background:#CDBFA9} .bar span{margin-left:10px}
+.phone{position:relative;width:min(100%,399px);padding:12px;border-radius:56px;background:#0E1A22;box-shadow:0 40px 90px rgba(8,20,28,.6),inset 0 0 0 2px #2B3A44}
+.phone .fit{border-radius:0 0 44px 44px;overflow:hidden}
+.status{display:flex;justify-content:space-between;align-items:center;height:54px;padding:6px 34px 0 40px;border-radius:44px 44px 0 0;background:#fff;color:#1F3A4D;font-weight:700;font-size:15px}
+.status .bat{width:26px;height:12px;border-radius:4px;border:1.5px solid #1F3A4D;box-shadow:inset 0 0 0 2px #fff;background:#1F3A4D}
+.notch{position:absolute;z-index:5;top:24px;left:50%;width:110px;height:30px;margin-left:-55px;border-radius:20px;background:#0E1A22}
+.fit{overflow:hidden} .fit>.mail{transform-origin:0 0}
+.mail{color:#2A1E17} .mail a{color:#9A5B2B} .mail a:hover{color:#2A1E17}
+.mail p,.mail h1,.mail h2,.mail h3{text-wrap:wrap}
+
+/* Système commun */
+.sys{padding:clamp(64px,8vw,120px) 0;background:var(--creme);color:var(--encre)}
+.sys h2{font-size:clamp(36px,4vw,52px);line-height:1.02;color:var(--seine)}
+.sys .kick{color:var(--caramel-f)}
+.sys .intro{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:end}
+.sys .intro p{margin:0;color:#5A4A3F;max-width:34em}
+.sw{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:16px}
+.sw li{display:grid;gap:4px;font-size:14px;line-height:1.35}
+.sw b{display:block;aspect-ratio:1/1.1;border-radius:16px;margin-bottom:10px;box-shadow:inset 0 0 0 1px rgba(42,30,23,.12)}
+.sw strong{font-size:15px} .sw span{color:#6A5A4E} .sw code{font:500 12.5px 'DM Sans',Arial,sans-serif;color:#8A7A6E;letter-spacing:.04em}
+.rules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px}
+.rule{padding:28px;border-radius:20px;background:#fff}
+.rule h3{font-size:22px;color:var(--seine);margin-bottom:10px}
+.rule p{margin:0;font-size:15px;color:#5A4A3F}
+.rule .aa{font:700 44px/1 'Fraunces',Georgia,serif;font-variation-settings:'SOFT' 100,'opsz' 144;color:var(--seine)} .rule .aa em{color:var(--caramel)}
+.rule .sans{font:500 30px/1 'DM Sans',Arial,sans-serif;color:var(--encre)}
+.rule dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 16px;font-size:15px} .rule dt{font-weight:700;color:var(--seine)} .rule dd{margin:0;color:#5A4A3F}
+
+/* Terminus */
+.end{position:relative;padding:clamp(64px,8vw,120px) 0 0;background:radial-gradient(900px 600px at 30% 0%,#2C5371 0%,rgba(31,58,77,0) 70%),var(--seine)}
+.end h2{font-size:clamp(40px,5vw,64px);line-height:1}
+.contact{margin-top:40px;display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,1.1fr);gap:28px 36px;align-items:center;padding:clamp(24px,3vw,40px);border-radius:28px;background:#FBF6EE;color:var(--encre);box-shadow:0 30px 70px rgba(8,20,28,.4)}
+.contact img{width:128px;height:128px;border-radius:50%;object-fit:cover;object-position:50% 30%;border:3px solid var(--seine)}
+.who strong{display:block;font:700 40px/1 'Fraunces',Georgia,serif;font-variation-settings:'SOFT' 100,'opsz' 144;color:var(--seine)}
+.who span{display:block;margin-top:10px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--caramel-f)}
+.who a{display:inline-block;margin-top:8px;font-weight:700;font-size:18px;color:var(--encre);text-decoration:none}
+.steps{list-style:none;margin:0;padding:0 0 0 36px;border-left:1.5px solid #E2D6C4;display:grid;gap:14px;font-size:17px}
+.steps li{display:flex;align-items:center;gap:14px}
+.steps li b{flex:none;display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--seine);color:var(--creme);font:700 17px 'Fraunces',Georgia,serif}
+.cta{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;min-height:64px;padding:0 28px;border-radius:16px;background:var(--caramel-f);color:#fff;text-decoration:none;font-weight:700;font-size:19px;transition:background .2s}
+.cta:hover{background:#87501F}
+.end .water{margin-top:clamp(80px,10vw,140px)} .end .boat{left:auto;right:12%}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 40px;padding:40px 0 48px;font-size:14px;color:var(--muted)}
+.foot p{margin:0;max-width:44em}
+.foot .tag{letter-spacing:.12em;text-transform:uppercase;font-size:13px}
+
+@media (max-width:1000px){
+  .hero-in,.stop-in,.sys .intro{grid-template-columns:minmax(0,1fr)}
+  .side{position:static}
+  .fan{max-width:640px;margin:0 auto} .hero-in>div:first-child{padding-bottom:0}
+  .sw{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .rules{grid-template-columns:minmax(0,1fr)}
+  .contact{grid-template-columns:auto minmax(0,1fr)} .steps{grid-column:1/-1;border-left:0;padding:0}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .top .by{font-size:13px}.by a:not(.back){display:none}
+  .hero .lead{font-size:17px}
+  .boat{width:84px;top:-41px} .hero .boat{display:none}
+  .card{width:46%;bottom:-40px} .c1{left:27%;bottom:-16px}
+  .switch{display:flex} .switch button{flex:1}
+  .stage{margin:0 calc(-1 * max(5vw,20px))} .phone{padding:0;background:none;box-shadow:none;width:100%;border-radius:0} .phone .fit{border-radius:0} .notch,.status{display:none} .win{width:100%;border-radius:0}
+  .win .bar{display:none}
+  .sw{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .contact{grid-template-columns:minmax(0,1fr);text-align:left} .contact img{width:104px;height:104px}
+  .cta{font-size:17px;padding:0 22px}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap top">
+    <a class="brand" href="#top" id="top"><svg width="40" height="26" viewBox="40 60 120 80" aria-hidden="true"><path d="M86 84 C82 78 90 74 86 68 M94 84 C90 78 98 74 94 68" fill="none" stroke="#B5703A" stroke-width="5" stroke-linecap="round"/><rect x="86" y="88" width="9" height="16" fill="#F4ECDF"/><rect x="112" y="92" width="26" height="14" rx="2" fill="#F4ECDF"/><path d="M50 106 H152 L144 122 H60 Z" fill="#F4ECDF"/></svg>Batelier</a>
+    <p class="by"><a class="back" href="../index.html">← Le site du café</a><a href="../coulisses.html">Les coulisses</a></p>
+  </div>
+  <div class="wrap hero-in">
+    <div>
+      <p class="kick">Étude de cas · Café de quartier</p>
+      <h1>Les 3 emails,<br><em>en entier.</em></h1>
+      <p class="lead">Sur Instagram, tu n’en voyais qu’un morceau. Ici, tu peux les lire du haut jusqu’en bas, sur ordinateur ou sur téléphone, comme s’ils arrivaient dans ta boîte mail.</p>
+      <nav class="chips" aria-label="Aller à un email"><a href="#bienvenue">Bienvenue</a><a href="#promo">Promo</a><a href="#newsletter">Newsletter</a></nav>
+    </div>
+    <div class="fan"><a class="card c0" href="#bienvenue"><img src="assets/top-bienvenue.webp" alt="Début de l’email Ton premier café, c’est cadeau." width="600" height="780"></a><a class="card c1" href="#promo"><img src="assets/top-promo.webp" alt="Début de l’email Les grains d’hiver à -20&nbsp;%." width="600" height="780"></a><a class="card c2" href="#newsletter"><img src="assets/top-newsletter.webp" alt="Début de l’email Les nouvelles du quai." width="600" height="780"></a></div>
+  </div>
+  <div class="water">
+    <svg class="wave" viewBox="0 0 1440 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20 C 120 4 240 4 360 20 S 600 36 720 20 S 960 4 1080 20 S 1320 36 1440 20" fill="none" stroke="currentColor" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg>
+    <svg class="boat" viewBox="40 60 120 70" aria-hidden="true"><path d="M86 84 C82 78 90 74 86 68 M94 84 C90 78 98 74 94 68" fill="none" stroke="#B5703A" stroke-width="5" stroke-linecap="round"/><rect x="86" y="88" width="9" height="16" fill="#F4ECDF"/><rect x="112" y="92" width="26" height="14" rx="2" fill="#F4ECDF"/><path d="M50 106 H152 L144 122 H60 Z" fill="#F4ECDF"/></svg>
+    <div class="wrap"><p class="note">Batelier est un café fictif, imaginé de A à Z pour mon portfolio&nbsp;: logo, couleurs, print et emails.</p></div>
+    <svg class="wave2" viewBox="0 0 1440 24" preserveAspectRatio="none" aria-hidden="true"><path d="M0 12 C 180 2 360 2 540 12 S 900 22 1080 12 S 1300 4 1440 12" fill="none" stroke="currentColor" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>
+  </div>
+</header>
+<main>
+
+<section class="stop" id="bienvenue" aria-labelledby="h-bienvenue">
+  <div class="stop-in">
+    <div class="side">
+      <p class="kick">Escale 1 · L’email de bienvenue</p>
+      <h2 id="h-bienvenue">Ton premier café,<br><em>c’est cadeau.</em></h2>
+      <p class="lead">Il part dès l’inscription à la newsletter. Son rôle&nbsp;: donner une vraie raison de pousser la porte du café, avec un premier café offert.</p>
+      <div class="subject"><span>Objet</span>Bienvenue à bord&nbsp;: ton premier café est pour nous</div>
+      <ul class="pts"><li>Le cadeau passe en premier&nbsp;: un café offert, valable 30&nbsp;jours, sur présentation du mail.</li><li>Le tampon de la marque à cheval entre la photo et le texte, pour lier les deux.</li><li>Un seul bouton principal. Le reste passe en liens texte, pour ne pas disperser.</li><li>Des photos en demi-lunes qui alternent à gauche et à droite pour rythmer la lecture.</li></ul>
+      <div class="switch" role="group" aria-label="Version affichée">
+        <button type="button" data-v="d" aria-pressed="true">Ordinateur</button>
+        <button type="button" data-v="m" aria-pressed="false">Téléphone</button>
+      </div>
+    </div>
+    <div class="stage" data-view="d">
+      <figure class="win v-d"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>Boîte de réception</span></div>
+        <div class="fit" data-w="600"><div class="mail"><div style="width: 600px; min-height: 0; box-sizing: border-box; background: #F4ECDF; color: #2A1E17; font-family: 'DM Sans', Arial, sans-serif; display: flex; flex-direction: column; overflow: hidden">
+  <div style="background: #FFFFFF; border-bottom: 1px solid #E6D9C4; padding: 14px 40px; display: flex; gap: 12px; align-items: center">
+    <div style="width: 40px; height: 40px; border-radius: 50%; background: #1F3A4D; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg width="26" height="17" viewBox="40 60 120 80" aria-hidden="true"><path d="M86 84 C82 78 90 74 86 68 M94 84 C90 78 98 74 94 68" fill="none" stroke="#B5703A" stroke-width="5" stroke-linecap="round"></path><rect x="86" y="88" width="9" height="16" fill="#F4ECDF"></rect><rect x="112" y="92" width="26" height="14" rx="2" fill="#F4ECDF"></rect><path d="M50 106 H152 L144 122 H60 Z" fill="#F4ECDF"></path></svg></div>
+    <div style="display: flex; flex-direction: column; gap: 2px; min-width: 0; flex: 1">
+      <p style="margin: 0; font-size: 13px; color: #2A1E17"><b>Batelier</b> <span style="color: #7A6A5E">· bonjour@batelier.cafe</span></p>
+      <p style="margin: 0; font-size: 14px; font-weight: 700; color: #1F3A4D; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Bienvenue à bord : ton premier café est pour nous</p>
+      <p style="margin: 0; font-size: 13px; color: #7A6A5E; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Montre ce mail au comptoir, il est valable 30 jours.</p>
+    </div>
+  </div>
+
+  <div style="position: relative; height: 640px; background: #1F3A4D; overflow: hidden">
+    <img src="assets/d0b75fce60420de4f9e0a3398b281542.webp" alt="Grains de café torréfiés" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+    <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(31,58,77,0.55) 0%, rgba(31,58,77,0.85) 100%)"></div>
+    <div style="position: relative; height: 100%; box-sizing: border-box; padding: 24px 40px 100px; display: flex; flex-direction: column">
+      <div style="display: flex; justify-content: space-between; align-items: center">
+        <div style="display: flex; align-items: center; gap: 8px"><svg width="40" height="26" viewBox="40 60 120 80" aria-hidden="true"><path d="M86 84 C82 78 90 74 86 68 M94 84 C90 78 98 74 94 68" fill="none" stroke="#B5703A" stroke-width="5" stroke-linecap="round"></path><rect x="86" y="88" width="9" height="16" fill="#F4ECDF"></rect><rect x="112" y="92" width="26" height="14" rx="2" fill="#F4ECDF"></rect><path d="M50 106 H152 L144 122 H60 Z" fill="#F4ECDF"></path></svg><span style="font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100; font-weight: 600; font-size: 24px; color: #F4ECDF">Batelier</span></div>
+        <div style="display: flex; gap: 12px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F4ECDF" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.6" fill="#F4ECDF"></circle></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F4ECDF" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"></path></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F4ECDF" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"></path><path d="M14 3c0 3 2 5 5 5"></path></svg></div>
+      </div>
+      <div style="margin-top: auto; display: flex; flex-direction: column; gap: 14px; align-items: flex-start">
+        <p style="margin: 0; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 700; color: #8FB8A8">Café &amp; torréfaction · Conflans</p>
+        <h1 style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100, 'opsz' 144; font-weight: 700; font-size: 84px; line-height: 0.92; color: #F4ECDF">Bienvenue<br><span style="font-style: italic; color: #B5703A">à bord.</span></h1>
+        <p style="margin: 0; font-size: 17px; line-height: 1.45; color: #F4ECDF; max-width: 340px">Un café de quartier, torréfié sur place au bord de la Seine. Et ton premier café, c'est nous qui l'offrons.</p>
+        <div style="margin-top: 6px; display: flex; flex-wrap: wrap; gap: 12px">
+          <a href="#" tabindex="-1" style="display: inline-block; background: #9A5B2B; color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 16px; padding: 15px 26px; border-radius: 999px">Je passe au café</a>
+          <a href="#" tabindex="-1" style="display: inline-block; border: 2px solid #F4ECDF; color: #F4ECDF; text-decoration: none; font-weight: 700; font-size: 16px; padding: 13px 24px; border-radius: 999px">Découvrir nos grains</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div style="position: relative; padding: 84px 40px 56px; display: flex; flex-direction: row; align-items: center; gap: 28px">
+    <svg width="150px" height="150px" viewBox="0 0 200 200" role="img" aria-label="Tampon Batelier, café et torréfaction, Conflans" style="position: absolute; top: -75px; right: 36px; z-index: 2"><defs><path id="ring-bienvenue-d" d="M100 100 m-73 0 a73 73 0 1 1 146 0 a73 73 0 1 1 -146 0"></path></defs><circle cx="100" cy="100" r="99" fill="#F4ECDF"></circle><circle cx="100" cy="100" r="94" fill="none" stroke="#1F3A4D" stroke-width="4"></circle><circle cx="100" cy="100" r="62" fill="none" stroke="#1F3A4D" stroke-width="2"></circle><text transform="rotate(57.44 100 100)" font-family="DM Sans, Arial, sans-serif" font-weight="700" font-size="13" fill="#1F3A4D"><textPath href="#ring-bienvenue-d" textLength="454.0" lengthAdjust="spacing">BATELIER · CAFÉ &amp; TORRÉFACTION · CONFLANS ·&#160;</textPath></text><g transform="translate(100 100) scale(0.9) translate(-101 -102.5)"><path d="M86 84 C82 78 90 74 86 68 M94 84 C90 78 98 74 94 68" fill="none" stroke="#B5703A" stroke-width="3" stroke-linecap="round"></path><rect x="86" y="88" width="9" height="16" fill="#1F3A4D"></rect><rect x="112" y="92" width="26" height="14" rx="2" fill="#1F3A4D"></rect><path d="M50 106 H152 L144 122 H60 Z" fill="#1F3A4D"></path><path d="M50 132 C58 127 66 137 74 132 C82 127 90 137 98 132 C106 127 114 137 122 132 C130 127 138 137 146 132" fill="none" stroke="#1F3A4D" stroke-width="3" stroke-linecap="round"></path></g></svg>
+    <img src="assets/3bfadf189879f0577b82b3154bbd8339.webp" alt="Cappuccino avec un cœur en latte art" style="width: 220px; height: 220px; object-fit: cover; border-radius: 50%; border: 6px solid #FFFFFF; flex-shrink: 0">
+    <div style="display: flex; flex-direction: column; gap: 12px">
+      <h2 style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100, 'opsz' 96; font-weight: 600; font-size: 38px; line-height: 1; color: #1F3A4D">Torréfié ici,<br>bu ici.</h2>
+      <p style="margin: 0; font-size: 16px; line-height: 1.55">Un ancien local de mariniers au bord de la Seine. Un torréfacteur qui chauffe dès 7 h. Et ton café qui t'attend sur le quai.</p>
+    </div>
+  </div>
+
+  <svg width="100%" height="36" viewBox="0 0 600 36" preserveAspectRatio="none" aria-hidden="true" style="display: block; margin-top: -1px; background: #1F3A4D"><path d="M0 0 H600 V14 C540 34 480 34 420 18 C360 2 300 2 240 18 C180 34 120 34 60 18 C36 12 18 10 0 14 Z" fill="#F4ECDF"></path></svg>
+  <div style="background: #1F3A4D; color: #F4ECDF; padding: 32px 40px 56px; display: flex; flex-direction: column; align-items: center; gap: 16px; text-align: center">
+    <p style="margin: 0; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 700; color: #8FB8A8">Ton cadeau de bienvenue</p>
+    <h2 style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100, 'opsz' 144; font-weight: 700; font-size: 44px; line-height: 1; color: #F4ECDF">Ton premier café,<br><span style="font-style: italic; color: #B5703A">c'est cadeau.</span></h2>
+    <p style="margin: 0; font-size: 16px; line-height: 1.5; color: #F4ECDF; max-width: 380px">Montre cet email au comptoir, on s'occupe du&nbsp;reste.</p>
+    <a href="#" tabindex="-1" style="display: inline-block; background: #9A5B2B; color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 16px; padding: 15px 28px; border-radius: 999px">Je passe au café</a>
+    <p style="margin: 0; font-size: 12px; color: #8FB8A8">Valable 30 jours, un café par personne, au 8 quai des Mariniers.</p>
+    <div style="width: 100%; max-width: 380px; border-top: 1px solid rgba(244,236,223,0.25); margin-top: 10px; padding-top: 22px; display: flex; flex-direction: column; align-items: center; gap: 14px">
+    <p style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100; font-weight: 600; font-size: 20px; color: #F4ECDF">Ta carte de fidélité t'attend au&nbsp;comptoir</p>
+    <p style="margin: 0; font-size: 14px; color: #F4ECDF">10 escales, le 10e café offert. Le premier tampon est pour&nbsp;nous.</p>
+    <div style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; justify-items: center; width: 100%; max-width: 290px">
+<div style="width: 46px; height: 46px; border-radius: 50%; box-sizing: border-box; display: flex; align-items: center; justify-content: center; background: #F4ECDF; transform: rotate(-8deg)"><svg width="30" height="20" viewBox="40 60 120 80" aria-hidden="true"><path d="M86 84 C82 78 90 74 86 68 M94 84 C90 78 98 74 94 68" fill="none" stroke="#B5703A" stroke-width="5" stroke-linecap="round"></path><rect x="86" y="88" width="9" height="16" fill="#1F3A4D"></rect><rect x="112" y="92" width="26" height="14" rx="2" fill="#1F3A4D"></rect><path d="M50 106 H152 L144 122 H60 Z" fill="#1F3A4D"></path></svg></div>
+<div style="width: 46px; height: 46px; border-radius: 50%; box-sizing: border-box; display: flex; align-items: center; justify-content: center; border: 1.5px dashed #8FB8A8"><span style="font-size: 13px; color: #F4ECDF">2</span></div>
+<div style="width: 46px; height: 46px; border-radius: 50%; box-sizing: border-box; display: flex; align-items: center; justify-content: center; border: 1.5px dashed #8FB8A8"><span style="font-size: 13px; color: #F4ECDF">3</span></div>
+<div style="width: 46px; height: 46px; border-radius: 50%; box-sizing: border-box; display: flex; align-items: center; justify-content: center; border: 1.5px dashed #8FB8A8"><span style="font-size: 13px; color: #F4ECDF">4</span></div>
+<div style="width: 46px; height: 46px; border-radius: 50%; box-sizing: border-box; display: flex; align-items: center; justify-content: center; border: 1.5px dashed #8FB8A8"><span style="font-size: 13px; color: #F4ECDF">5</span></div>
+<div style="width: 46px; height: 46px; border-radius: 50%; box-sizing: border-box; display: flex; align-items: center; justify-content: center; border: 1.5px dashed #8FB8A8"><span style="font-size: 13px; color: #F4ECDF">6</span></div>
+<div style="width: 46px; height: 46px; border-radius: 50%; box-sizing: border-box; display: flex; align-items: center; justify-content: center; border: 1.5px dashed #8FB8A8"><span style="font-size: 13px; color: #F4ECDF">7</span></div>
+<div style="width: 46px; height: 46px; border-radius: 50%; box-sizing: border-box; display: flex; align-items: center; justify-content: center; border: 1.5px dashed #8FB8A8"><span style="font-size: 13px; color: #F4ECDF">8</span></div>
+<div style="width: 46px; height: 46px; border-radius: 50%; box-sizing: border-box; display: flex; align-items: center; justify-content: center; border: 1.5px dashed #8FB8A8"><span style="font-size: 13px; color: #F4ECDF">9</span></div>
+<div style="width: 46px; height: 46px; border-radius: 50%; box-sizing: border-box; display: flex; align-items: center; justify-content: center; background: #9A5B2B"><span style="font-family: 'Fraunces', Georgia, serif; font-weight: 700; font-size: 11px; line-height: 1.05; text-align: center; color: #FFFFFF">10e<br>offert</span></div>
+    </div>
+    </div>
+  </div>
+  <svg width="100%" height="36" viewBox="0 0 600 36" preserveAspectRatio="none" aria-hidden="true" style="display: block; margin-top: -1px; background: #F4ECDF"><path d="M0 0 H600 V14 C540 34 480 34 420 18 C360 2 300 2 240 18 C180 34 120 34 60 18 C36 12 18 10 0 14 Z" fill="#1F3A4D"></path></svg>
+
+  <div style="background: #F4ECDF; padding: 56px 0 56px; display: flex; flex-direction: column; gap: 32px">
+    <h2 style="margin: 0; padding: 0 40px; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100, 'opsz' 96; font-weight: 600; font-size: 34px; line-height: 1.05; color: #1F3A4D; text-align: center">À bord, on te sert…</h2>
+<div style="display: flex; flex-direction: row; align-items: center; gap: 24px">
+  <img src="assets/bb85936892f842c35e8433998dfacb8e.webp" alt="Espresso versé dans un verre" style="width: 280px; height: 210px; object-fit: cover; border-radius: 0 999px 999px 0; align-self: center; flex-shrink: 0">
+  <div style="display: flex; flex-direction: column; gap: 8px; padding: 0 40px; align-items: flex-start">
+    <p style="margin: 0; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 700; color: #9A5B2B">Au comptoir</p>
+    <h3 style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100; font-weight: 600; font-size: 28px; line-height: 1.05; color: #1F3A4D">L'espresso maison</h3>
+    <p style="margin: 0; font-size: 15px; line-height: 1.5">Corsé, rond, tiré à la minute. Comme les mariniers l'aimaient.</p>
+    <a href="#" tabindex="-1" style="margin-top: 4px; color: #9A5B2B; font-weight: 700; font-size: 15px; text-decoration: underline; text-underline-offset: 4px">Voir la carte →</a>
+  </div>
+</div>
+<div style="display: flex; flex-direction: row-reverse; align-items: center; gap: 24px">
+  <img src="assets/926a4a21e86a4df28345d5291393f09b.webp" alt="Croissants aux amandes" style="width: 280px; height: 210px; object-fit: cover; border-radius: 999px 0 0 999px; align-self: center; flex-shrink: 0">
+  <div style="display: flex; flex-direction: column; gap: 8px; padding: 0 40px; align-items: flex-start">
+    <p style="margin: 0; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 700; color: #9A5B2B">Fait maison</p>
+    <h3 style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100; font-weight: 600; font-size: 28px; line-height: 1.05; color: #1F3A4D">Croissants<br>&amp;&nbsp;cie</h3>
+    <p style="margin: 0; font-size: 15px; line-height: 1.5">Sortis du four chaque matin. Premier arrivé, premier servi.</p>
+    <a href="#" tabindex="-1" style="margin-top: 4px; color: #9A5B2B; font-weight: 700; font-size: 15px; text-decoration: underline; text-underline-offset: 4px">Voir les douceurs →</a>
+  </div>
+</div>
+<div style="display: flex; flex-direction: row; align-items: center; gap: 24px">
+  <img src="assets/b94a381947285f28bb3452dcc99078b8.webp" alt="Bol de grains de café torréfiés" style="width: 280px; height: 210px; object-fit: cover; border-radius: 0 999px 999px 0; align-self: center; flex-shrink: 0">
+  <div style="display: flex; flex-direction: column; gap: 8px; padding: 0 40px; align-items: flex-start">
+    <p style="margin: 0; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 700; color: #9A5B2B">À emporter</p>
+    <h3 style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100; font-weight: 600; font-size: 28px; line-height: 1.05; color: #1F3A4D">Nos grains en sachet</h3>
+    <p style="margin: 0; font-size: 15px; line-height: 1.5">Torréfiés cette semaine, 250 g, moulus pour ta cafetière si tu veux.</p>
+    <a href="#" tabindex="-1" style="margin-top: 4px; color: #9A5B2B; font-weight: 700; font-size: 15px; text-decoration: underline; text-underline-offset: 4px">Voir nos grains →</a>
+  </div>
+</div>
+  </div>
+
+  <svg width="100%" height="36" viewBox="0 0 600 36" preserveAspectRatio="none" aria-hidden="true" style="display: block; margin-top: -1px; background: #2A1E17"><path d="M0 0 H600 V14 C540 34 480 34 420 18 C360 2 300 2 240 18 C180 34 120 34 60 18 C36 12 18 10 0 14 Z" fill="#F4ECDF"></path></svg>
+  <div style="background: #2A1E17; color: #F4ECDF; display: flex; flex-direction: row">
+    <div style="flex: 1; padding: 40px 40px; display: flex; flex-direction: column; gap: 16px">
+      <h2 style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100; font-weight: 600; font-size: 28px; color: #F4ECDF">On t'attend sur le quai</h2>
+      <div style="display: flex; gap: 12px; align-items: flex-start; font-size: 15px; line-height: 1.45"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#B5703A" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"></path><circle cx="12" cy="9" r="2.5"></circle></svg><span>8 quai des Mariniers<br>78700 Conflans-Sainte-Honorine</span></div>
+      <div style="display: flex; gap: 12px; align-items: flex-start; font-size: 15px; line-height: 1.45"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#B5703A" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg><span>Mar → sam · 8 h – 18 h<br>Dimanche · 9 h – 13 h</span></div>
+      <div style="display: flex; gap: 12px; align-items: center; font-size: 15px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#B5703A" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.6" fill="#B5703A"></circle></svg><a href="#" tabindex="-1" style="color: #F4ECDF">@batelier.cafe</a></div>
+    </div>
+    <img src="assets/b66f4b48e968b287f5f600fa2f8da1f7.webp" alt="Péniche amarrée le long d'un quai de Seine" style="width: 220px; height: auto; object-fit: cover; border-radius: 999px 0 0 999px">
+  </div>
+  <svg width="100%" height="36" viewBox="0 0 600 36" preserveAspectRatio="none" aria-hidden="true" style="display: block; margin-top: -1px; background: #1F3A4D"><path d="M0 0 H600 V14 C540 34 480 34 420 18 C360 2 300 2 240 18 C180 34 120 34 60 18 C36 12 18 10 0 14 Z" fill="#2A1E17"></path></svg>
+<div style="flex-grow: 1; background: #1F3A4D; color: #F4ECDF; padding: 32px 40px 40px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; text-align: center; font-size: 12px; line-height: 1.5">
+    <div style="display: flex; gap: 20px; margin-bottom: 4px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F4ECDF" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.6" fill="#F4ECDF"></circle></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F4ECDF" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"></path></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F4ECDF" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"></path><path d="M14 3c0 3 2 5 5 5"></path></svg></div>
+    <p style="margin: 0">Batelier · 8 quai des Mariniers, 78700 Conflans-Sainte-Honorine</p>
+    <p style="margin: 0">Tu reçois cet email parce que tu as rejoint l'équipage Batelier.<br><a href="#" tabindex="-1" style="color: #F4ECDF">Se désinscrire</a> · Concept, projet personnel</p>
+    <p style="margin: 0; color: #8FB8A8">Photos : Matthew Feeney, Jonas Jacobsson, Hannah Busing, Sergio Arze, Wenceslao Moya, Dilip Poddar (Unsplash)</p>
+  </div>
+</div></div></div>
+        <figcaption class="sr">Email bienvenue, version ordinateur, en entier</figcaption></figure>
+      <figure class="phone v-m"><div class="notch" aria-hidden="true"></div><div class="status" aria-hidden="true"><span>9:41</span><span class="bat"></span></div>
+        <div class="fit" data-w="375"><div class="mail"><div style="width: 375px; min-height: 0; box-sizing: border-box; background: #F4ECDF; color: #2A1E17; font-family: 'DM Sans', Arial, sans-serif; display: flex; flex-direction: column; overflow: hidden">
+  <div style="background: #FFFFFF; border-bottom: 1px solid #E6D9C4; padding: 14px 20px; display: flex; gap: 12px; align-items: center">
+    <div style="width: 40px; height: 40px; border-radius: 50%; background: #1F3A4D; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg width="26" height="17" viewBox="40 60 120 80" aria-hidden="true"><path d="M86 84 C82 78 90 74 86 68 M94 84 C90 78 98 74 94 68" fill="none" stroke="#B5703A" stroke-width="5" stroke-linecap="round"></path><rect x="86" y="88" width="9" height="16" fill="#F4ECDF"></rect><rect x="112" y="92" width="26" height="14" rx="2" fill="#F4ECDF"></rect><path d="M50 106 H152 L144 122 H60 Z" fill="#F4ECDF"></path></svg></div>
+    <div style="display: flex; flex-direction: column; gap: 2px; min-width: 0; flex: 1">
+      <p style="margin: 0; font-size: 13px; color: #2A1E17"><b>Batelier</b> <span style="color: #7A6A5E">· bonjour@batelier.cafe</span></p>
+      <p style="margin: 0; font-size: 14px; font-weight: 700; color: #1F3A4D; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Bienvenue à bord : ton premier café est pour nous</p>
+      <p style="margin: 0; font-size: 13px; color: #7A6A5E; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Montre ce mail au comptoir, il est valable 30 jours.</p>
+    </div>
+  </div>
+
+  <div style="position: relative; height: 600px; background: #1F3A4D; overflow: hidden">
+    <img src="assets/d0b75fce60420de4f9e0a3398b281542.webp" alt="Grains de café torréfiés" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+    <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(31,58,77,0.55) 0%, rgba(31,58,77,0.85) 100%)"></div>
+    <div style="position: relative; height: 100%; box-sizing: border-box; padding: 24px 20px 80px; display: flex; flex-direction: column">
+      <div style="display: flex; justify-content: space-between; align-items: center">
+        <div style="display: flex; align-items: center; gap: 8px"><svg width="40" height="26" viewBox="40 60 120 80" aria-hidden="true"><path d="M86 84 C82 78 90 74 86 68 M94 84 C90 78 98 74 94 68" fill="none" stroke="#B5703A" stroke-width="5" stroke-linecap="round"></path><rect x="86" y="88" width="9" height="16" fill="#F4ECDF"></rect><rect x="112" y="92" width="26" height="14" rx="2" fill="#F4ECDF"></rect><path d="M50 106 H152 L144 122 H60 Z" fill="#F4ECDF"></path></svg><span style="font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100; font-weight: 600; font-size: 24px; color: #F4ECDF">Batelier</span></div>
+        <div style="display: flex; gap: 12px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F4ECDF" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.6" fill="#F4ECDF"></circle></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F4ECDF" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"></path></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F4ECDF" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"></path><path d="M14 3c0 3 2 5 5 5"></path></svg></div>
+      </div>
+      <div style="margin-top: auto; display: flex; flex-direction: column; gap: 14px; align-items: flex-start">
+        <p style="margin: 0; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 700; color: #8FB8A8">Café &amp; torréfaction · Conflans</p>
+        <h1 style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100, 'opsz' 144; font-weight: 700; font-size: 60px; line-height: 0.92; color: #F4ECDF">Bienvenue<br><span style="font-style: italic; color: #B5703A">à bord.</span></h1>
+        <p style="margin: 0; font-size: 17px; line-height: 1.45; color: #F4ECDF; max-width: 340px">Un café de quartier, torréfié sur place au bord de la Seine. Et ton premier café, c'est nous qui l'offrons.</p>
+        <div style="margin-top: 6px; display: flex; flex-wrap: wrap; gap: 12px">
+          <a href="#" tabindex="-1" style="display: inline-block; background: #9A5B2B; color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 16px; padding: 15px 26px; border-radius: 999px">Je passe au café</a>
+          <a href="#" tabindex="-1" style="display: inline-block; border: 2px solid #F4ECDF; color: #F4ECDF; text-decoration: none; font-weight: 700; font-size: 16px; padding: 13px 24px; border-radius: 999px">Découvrir nos grains</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div style="position: relative; padding: 60px 20px 44px; display: flex; flex-direction: column; align-items: center; gap: 28px">
+    <svg width="110px" height="110px" viewBox="0 0 200 200" role="img" aria-label="Tampon Batelier, café et torréfaction, Conflans" style="position: absolute; top: -55px; right: 16px; z-index: 2"><defs><path id="ring-bienvenue-m" d="M100 100 m-73 0 a73 73 0 1 1 146 0 a73 73 0 1 1 -146 0"></path></defs><circle cx="100" cy="100" r="99" fill="#F4ECDF"></circle><circle cx="100" cy="100" r="94" fill="none" stroke="#1F3A4D" stroke-width="4"></circle><circle cx="100" cy="100" r="62" fill="none" stroke="#1F3A4D" stroke-width="2"></circle><text transform="rotate(57.44 100 100)" font-family="DM Sans, Arial, sans-serif" font-weight="700" font-size="13" fill="#1F3A4D"><textPath href="#ring-bienvenue-m" textLength="454.0" lengthAdjust="spacing">BATELIER · CAFÉ &amp; TORRÉFACTION · CONFLANS ·&#160;</textPath></text><g transform="translate(100 100) scale(0.9) translate(-101 -102.5)"><path d="M86 84 C82 78 90 74 86 68 M94 84 C90 78 98 74 94 68" fill="none" stroke="#B5703A" stroke-width="3" stroke-linecap="round"></path><rect x="86" y="88" width="9" height="16" fill="#1F3A4D"></rect><rect x="112" y="92" width="26" height="14" rx="2" fill="#1F3A4D"></rect><path d="M50 106 H152 L144 122 H60 Z" fill="#1F3A4D"></path><path d="M50 132 C58 127 66 137 74 132 C82 127 90 137 98 132 C106 127 114 137 122 132 C130 127 138 137 146 132" fill="none" stroke="#1F3A4D" stroke-width="3" stroke-linecap="round"></path></g></svg>
+    <img src="assets/3bfadf189879f0577b82b3154bbd8339.webp" alt="Cappuccino avec un cœur en latte art" style="width: 220px; height: 220px; object-fit: cover; border-radius: 50%; border: 6px solid #FFFFFF; flex-shrink: 0">
+    <div style="display: flex; flex-direction: column; gap: 12px">
+      <h2 style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100, 'opsz' 96; font-weight: 600; font-size: 38px; line-height: 1; color: #1F3A4D">Torréfié ici,<br>bu ici.</h2>
+      <p style="margin: 0; font-size: 16px; line-height: 1.55">Un ancien local de mariniers au bord de la Seine. Un torréfacteur qui chauffe dès 7 h. Et ton café qui t'attend sur le quai.</p>
+    </div>
+  </div>
+
+  <svg width="100%" height="36" viewBox="0 0 600 36" preserveAspectRatio="none" aria-hidden="true" style="display: block; margin-top: -1px; background: #1F3A4D"><path d="M0 0 H600 V14 C540 34 480 34 420 18 C360 2 300 2 240 18 C180 34 120 34 60 18 C36 12 18 10 0 14 Z" fill="#F4ECDF"></path></svg>
+  <div style="background: #1F3A4D; color: #F4ECDF; padding: 32px 20px 44px; display: flex; flex-direction: column; align-items: center; gap: 16px; text-align: center">
+    <p style="margin: 0; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 700; color: #8FB8A8">Ton cadeau de bienvenue</p>
+    <h2 style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100, 'opsz' 144; font-weight: 700; font-size: 44px; line-height: 1; color: #F4ECDF">Ton premier café,<br><span style="font-style: italic; color: #B5703A">c'est cadeau.</span></h2>
+    <p style="margin: 0; font-size: 16px; line-height: 1.5; color: #F4ECDF; max-width: 380px">Montre cet email au comptoir, on s'occupe du&nbsp;reste.</p>
+    <a href="#" tabindex="-1" style="display: inline-block; background: #9A5B2B; color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 16px; padding: 15px 28px; border-radius: 999px">Je passe au café</a>
+    <p style="margin: 0; font-size: 12px; color: #8FB8A8">Valable 30 jours, un café par personne, au 8 quai des Mariniers.</p>
+    <div style="width: 100%; max-width: 380px; border-top: 1px solid rgba(244,236,223,0.25); margin-top: 10px; padding-top: 22px; display: flex; flex-direction: column; align-items: center; gap: 14px">
+    <p style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100; font-weight: 600; font-size: 20px; color: #F4ECDF">Ta carte de fidélité t'attend au&nbsp;comptoir</p>
+    <p style="margin: 0; font-size: 14px; color: #F4ECDF">10 escales, le 10e café offert. Le premier tampon est pour&nbsp;nous.</p>
+    <div style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; justify-items: center; width: 100%; max-width: 290px">
+<div style="width: 46px; height: 46px; border-radius: 50%; box-sizing: border-box; display: flex; align-items: center; justify-content: center; background: #F4ECDF; transform: rotate(-8deg)"><svg width="30" height="20" viewBox="40 60 120 80" aria-hidden="true"><path d="M86 84 C82 78 90 74 86 68 M94 84 C90 78 98 74 94 68" fill="none" stroke="#B5703A" stroke-width="5" stroke-linecap="round"></path><rect x="86" y="88" width="9" height="16" fill="#1F3A4D"></rect><rect x="112" y="92" width="26" height="14" rx="2" fill="#1F3A4D"></rect><path d="M50 106 H152 L144 122 H60 Z" fill="#1F3A4D"></path></svg></div>
+<div style="width: 46px; height: 46px; border-radius: 50%; box-sizing: border-box; display: flex; align-items: center; justify-content: center; border: 1.5px dashed #8FB8A8"><span style="font-size: 13px; color: #F4ECDF">2</span></div>
+<div style="width: 46px; height: 46px; border-radius: 50%; box-sizing: border-box; display: flex; align-items: center; justify-content: center; border: 1.5px dashed #8FB8A8"><span style="font-size: 13px; color: #F4ECDF">3</span></div>
+<div style="width: 46px; height: 46px; border-radius: 50%; box-sizing: border-box; display: flex; align-items: center; justify-content: center; border: 1.5px dashed #8FB8A8"><span style="font-size: 13px; color: #F4ECDF">4</span></div>
+<div style="width: 46px; height: 46px; border-radius: 50%; box-sizing: border-box; display: flex; align-items: center; justify-content: center; border: 1.5px dashed #8FB8A8"><span style="font-size: 13px; color: #F4ECDF">5</span></div>
+<div style="width: 46px; height: 46px; border-radius: 50%; box-sizing: border-box; display: flex; align-items: center; justify-content: center; border: 1.5px dashed #8FB8A8"><span style="font-size: 13px; color: #F4ECDF">6</span></div>
+<div style="width: 46px; height: 46px; border-radius: 50%; box-sizing: border-box; display: flex; align-items: center; justify-content: center; border: 1.5px dashed #8FB8A8"><span style="font-size: 13px; color: #F4ECDF">7</span></div>
+<div style="width: 46px; height: 46px; border-radius: 50%; box-sizing: border-box; display: flex; align-items: center; justify-content: center; border: 1.5px dashed #8FB8A8"><span style="font-size: 13px; color: #F4ECDF">8</span></div>
+<div style="width: 46px; height: 46px; border-radius: 50%; box-sizing: border-box; display: flex; align-items: center; justify-content: center; border: 1.5px dashed #8FB8A8"><span style="font-size: 13px; color: #F4ECDF">9</span></div>
+<div style="width: 46px; height: 46px; border-radius: 50%; box-sizing: border-box; display: flex; align-items: center; justify-content: center; background: #9A5B2B"><span style="font-family: 'Fraunces', Georgia, serif; font-weight: 700; font-size: 11px; line-height: 1.05; text-align: center; color: #FFFFFF">10e<br>offert</span></div>
+    </div>
+    </div>
+  </div>
+  <svg width="100%" height="36" viewBox="0 0 600 36" preserveAspectRatio="none" aria-hidden="true" style="display: block; margin-top: -1px; background: #F4ECDF"><path d="M0 0 H600 V14 C540 34 480 34 420 18 C360 2 300 2 240 18 C180 34 120 34 60 18 C36 12 18 10 0 14 Z" fill="#1F3A4D"></path></svg>
+
+  <div style="background: #F4ECDF; padding: 44px 0 44px; display: flex; flex-direction: column; gap: 32px">
+    <h2 style="margin: 0; padding: 0 20px; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100, 'opsz' 96; font-weight: 600; font-size: 34px; line-height: 1.05; color: #1F3A4D; text-align: center">À bord, on te sert…</h2>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 24px">
+  <img src="assets/bb85936892f842c35e8433998dfacb8e.webp" alt="Espresso versé dans un verre" style="width: 88%; height: 210px; object-fit: cover; border-radius: 0 999px 999px 0; align-self: flex-start; flex-shrink: 0">
+  <div style="display: flex; flex-direction: column; gap: 8px; padding: 0 20px; align-items: flex-start">
+    <p style="margin: 0; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 700; color: #9A5B2B">Au comptoir</p>
+    <h3 style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100; font-weight: 600; font-size: 28px; line-height: 1.05; color: #1F3A4D">L'espresso maison</h3>
+    <p style="margin: 0; font-size: 15px; line-height: 1.5">Corsé, rond, tiré à la minute. Comme les mariniers l'aimaient.</p>
+    <a href="#" tabindex="-1" style="margin-top: 4px; color: #9A5B2B; font-weight: 700; font-size: 15px; text-decoration: underline; text-underline-offset: 4px">Voir la carte →</a>
+  </div>
+</div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 24px">
+  <img src="assets/926a4a21e86a4df28345d5291393f09b.webp" alt="Croissants aux amandes" style="width: 88%; height: 210px; object-fit: cover; border-radius: 999px 0 0 999px; align-self: flex-end; flex-shrink: 0">
+  <div style="display: flex; flex-direction: column; gap: 8px; padding: 0 20px; align-items: flex-start">
+    <p style="margin: 0; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 700; color: #9A5B2B">Fait maison</p>
+    <h3 style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100; font-weight: 600; font-size: 28px; line-height: 1.05; color: #1F3A4D">Croissants<br>&amp;&nbsp;cie</h3>
+    <p style="margin: 0; font-size: 15px; line-height: 1.5">Sortis du four chaque matin. Premier arrivé, premier servi.</p>
+    <a href="#" tabindex="-1" style="margin-top: 4px; color: #9A5B2B; font-weight: 700; font-size: 15px; text-decoration: underline; text-underline-offset: 4px">Voir les douceurs →</a>
+  </div>
+</div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 24px">
+  <img src="assets/b94a381947285f28bb3452dcc99078b8.webp" alt="Bol de grains de café torréfiés" style="width: 88%; height: 210px; object-fit: cover; border-radius: 0 999px 999px 0; align-self: flex-start; flex-shrink: 0">
+  <div style="display: flex; flex-direction: column; gap: 8px; padding: 0 20px; align-items: flex-start">
+    <p style="margin: 0; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 700; color: #9A5B2B">À emporter</p>
+    <h3 style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100; font-weight: 600; font-size: 28px; line-height: 1.05; color: #1F3A4D">Nos grains en sachet</h3>
+    <p style="margin: 0; font-size: 15px; line-height: 1.5">Torréfiés cette semaine, 250 g, moulus pour ta cafetière si tu veux.</p>
+    <a href="#" tabindex="-1" style="margin-top: 4px; color: #9A5B2B; font-weight: 700; font-size: 15px; text-decoration: underline; text-underline-offset: 4px">Voir nos grains →</a>
+  </div>
+</div>
+  </div>
+
+  <svg width="100%" height="36" viewBox="0 0 600 36" preserveAspectRatio="none" aria-hidden="true" style="display: block; margin-top: -1px; background: #2A1E17"><path d="M0 0 H600 V14 C540 34 480 34 420 18 C360 2 300 2 240 18 C180 34 120 34 60 18 C36 12 18 10 0 14 Z" fill="#F4ECDF"></path></svg>
+  <div style="background: #2A1E17; color: #F4ECDF; display: flex; flex-direction: column">
+    <div style="flex: 1; padding: 40px 20px; display: flex; flex-direction: column; gap: 16px">
+      <h2 style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100; font-weight: 600; font-size: 28px; color: #F4ECDF">On t'attend sur le quai</h2>
+      <div style="display: flex; gap: 12px; align-items: flex-start; font-size: 15px; line-height: 1.45"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#B5703A" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"></path><circle cx="12" cy="9" r="2.5"></circle></svg><span>8 quai des Mariniers<br>78700 Conflans-Sainte-Honorine</span></div>
+      <div style="display: flex; gap: 12px; align-items: flex-start; font-size: 15px; line-height: 1.45"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#B5703A" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg><span>Mar → sam · 8 h – 18 h<br>Dimanche · 9 h – 13 h</span></div>
+      <div style="display: flex; gap: 12px; align-items: center; font-size: 15px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#B5703A" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.6" fill="#B5703A"></circle></svg><a href="#" tabindex="-1" style="color: #F4ECDF">@batelier.cafe</a></div>
+    </div>
+    <img src="assets/b66f4b48e968b287f5f600fa2f8da1f7.webp" alt="Péniche amarrée le long d'un quai de Seine" style="width: 100%; height: 200px; object-fit: cover; border-radius: 0">
+  </div>
+  <svg width="100%" height="36" viewBox="0 0 600 36" preserveAspectRatio="none" aria-hidden="true" style="display: block; margin-top: -1px; background: #1F3A4D"><path d="M0 0 H600 V14 C540 34 480 34 420 18 C360 2 300 2 240 18 C180 34 120 34 60 18 C36 12 18 10 0 14 Z" fill="#2A1E17"></path></svg>
+<div style="flex-grow: 1; background: #1F3A4D; color: #F4ECDF; padding: 32px 20px 40px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; text-align: center; font-size: 12px; line-height: 1.5">
+    <div style="display: flex; gap: 20px; margin-bottom: 4px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F4ECDF" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.6" fill="#F4ECDF"></circle></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F4ECDF" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"></path></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F4ECDF" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"></path><path d="M14 3c0 3 2 5 5 5"></path></svg></div>
+    <p style="margin: 0">Batelier · 8 quai des Mariniers, 78700 Conflans-Sainte-Honorine</p>
+    <p style="margin: 0">Tu reçois cet email parce que tu as rejoint l'équipage Batelier.<br><a href="#" tabindex="-1" style="color: #F4ECDF">Se désinscrire</a> · Concept, projet personnel</p>
+    <p style="margin: 0; color: #8FB8A8">Photos : Matthew Feeney, Jonas Jacobsson, Hannah Busing, Sergio Arze, Wenceslao Moya, Dilip Poddar (Unsplash)</p>
+  </div>
+</div></div></div>
+        <figcaption class="sr">Email bienvenue, version téléphone, en entier</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="stop" id="promo" aria-labelledby="h-promo">
+  <div class="stop-in">
+    <div class="side">
+      <p class="kick">Escale 2 · L’email promo</p>
+      <h2 id="h-promo">Les grains d’hiver<br><em>à -20&nbsp;%.</em></h2>
+      <p class="lead">Une seule offre, et sa date de fin visible dès l’objet. Les trois cafés sont présentés comme de vraies fiches produit, prix barré compris.</p>
+      <div class="subject"><span>Objet</span>-20&nbsp;% sur nos grains d’hiver, jusqu’à dimanche</div>
+      <ul class="pts"><li>Un vrai sachet en photo, posé à cheval entre le bleu et le crème.</li><li>Une carte par origine, avec ses notes de dégustation et son prix.</li><li>La date de fin rappelée juste sous le bouton.</li><li>Un rappel boutique en bas, pour ceux qui préfèrent venir sur place.</li></ul>
+      <div class="switch" role="group" aria-label="Version affichée">
+        <button type="button" data-v="d" aria-pressed="true">Ordinateur</button>
+        <button type="button" data-v="m" aria-pressed="false">Téléphone</button>
+      </div>
+    </div>
+    <div class="stage" data-view="d">
+      <figure class="win v-d"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>Boîte de réception</span></div>
+        <div class="fit" data-w="600"><div class="mail"><div style="width: 600px; min-height: 0; box-sizing: border-box; background: #F4ECDF; color: #2A1E17; font-family: 'DM Sans', Arial, sans-serif; display: flex; flex-direction: column; overflow: hidden">
+  <div style="background: #FFFFFF; border-bottom: 1px solid #E6D9C4; padding: 14px 40px; display: flex; gap: 12px; align-items: center">
+    <div style="width: 40px; height: 40px; border-radius: 50%; background: #1F3A4D; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg width="26" height="17" viewBox="40 60 120 80" aria-hidden="true"><path d="M86 84 C82 78 90 74 86 68 M94 84 C90 78 98 74 94 68" fill="none" stroke="#B5703A" stroke-width="5" stroke-linecap="round"></path><rect x="86" y="88" width="9" height="16" fill="#F4ECDF"></rect><rect x="112" y="92" width="26" height="14" rx="2" fill="#F4ECDF"></rect><path d="M50 106 H152 L144 122 H60 Z" fill="#F4ECDF"></path></svg></div>
+    <div style="display: flex; flex-direction: column; gap: 2px; min-width: 0; flex: 1">
+      <p style="margin: 0; font-size: 13px; color: #2A1E17"><b>Batelier</b> <span style="color: #7A6A5E">· bonjour@batelier.cafe</span></p>
+      <p style="margin: 0; font-size: 14px; font-weight: 700; color: #1F3A4D; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">-20 % sur nos grains d'hiver, jusqu'à dimanche</p>
+      <p style="margin: 0; font-size: 13px; color: #7A6A5E; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Guji, Huila, Cerrado. Torréfiés cette semaine à Conflans.</p>
+    </div>
+  </div>
+
+  <div style="position: relative; background: #1F3A4D; overflow: hidden">
+    <img src="assets/3396a168f5635accf7a13ddcbf3cf012.webp" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+    <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(31,58,77,0.78) 0%, rgba(31,58,77,0.94) 70%, #1F3A4D 100%)"></div>
+    <div style="position: relative; padding: 24px 40px 30px; display: flex; flex-direction: column; gap: 26px">
+      <div style="display: flex; justify-content: space-between; align-items: center">
+        <div style="display: flex; align-items: center; gap: 8px"><svg width="40" height="26" viewBox="40 60 120 80" aria-hidden="true"><path d="M86 84 C82 78 90 74 86 68 M94 84 C90 78 98 74 94 68" fill="none" stroke="#B5703A" stroke-width="5" stroke-linecap="round"></path><rect x="86" y="88" width="9" height="16" fill="#F4ECDF"></rect><rect x="112" y="92" width="26" height="14" rx="2" fill="#F4ECDF"></rect><path d="M50 106 H152 L144 122 H60 Z" fill="#F4ECDF"></path></svg><span style="font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100; font-weight: 600; font-size: 24px; color: #F4ECDF">Batelier</span></div>
+        <div style="display: flex; gap: 12px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F4ECDF" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.6" fill="#F4ECDF"></circle></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F4ECDF" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"></path></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F4ECDF" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"></path><path d="M14 3c0 3 2 5 5 5"></path></svg></div>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 14px; align-items: center; text-align: center">
+        <p style="margin: 0; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 700; color: #8FB8A8">Offre de la semaine</p>
+        <h1 style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100, 'opsz' 144; font-weight: 700; font-size: 60px; line-height: 0.95; color: #F4ECDF">Nos grains d'hiver<br><span style="font-style: italic; color: #B5703A">à -20 %.</span></h1>
+        <p style="margin: 0; font-size: 17px; line-height: 1.45; color: #F4ECDF; max-width: 400px">Torréfiés cette semaine, à Conflans. Trois cafés pour les matins froids.</p>
+        <div style="margin-top: 4px"><a href="#" tabindex="-1" style="display: inline-block; background: #9A5B2B; color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 16px; padding: 15px 26px; border-radius: 999px">Je choisis mon café</a></div>
+      </div>
+    </div>
+  </div>
+  <div style="position: relative; margin-top: -1px; display: flex; justify-content: center; padding: 0 40px 0; background: linear-gradient(180deg, #1F3A4D 0%, #1F3A4D 46%, #F4ECDF 46%, #F4ECDF 100%)">
+    <div style="position: relative; width: 300px; aspect-ratio: 700 / 988">
+      <img src="assets/475a0d980034e68e87ec198f744b0d5a.webp" alt="Sachet de grains d'hiver Batelier, 250 g" style="position: absolute; inset: 0; width: 100%; height: 100%">
+      <div style="position: absolute; top: 8%; right: -34px; width: 108px; height: 108px; border-radius: 50%; background: #9A5B2B; border: 3px solid #F4ECDF; display: flex; flex-direction: column; align-items: center; justify-content: center; color: #FFFFFF; box-shadow: 0 8px 20px rgba(0,0,0,0.25)">
+        <span style="font-family: 'Fraunces', Georgia, serif; font-weight: 800; font-size: 31px; line-height: 1">-20 %</span>
+        <span style="font-size: 10px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase">cette semaine</span>
+      </div>
+    </div>
+  </div>
+
+  <div style="padding: 56px 40px 0; display: flex; flex-direction: column; gap: 16px">
+    <div style="display: flex; flex-direction: column; gap: 8px; align-items: center; text-align: center; margin-bottom: 8px">
+      <p style="margin: 0; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 700; color: #9A5B2B">La sélection d'hiver</p>
+      <h2 style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100, 'opsz' 144; font-weight: 700; font-size: 38px; line-height: 1.02; color: #1F3A4D; text-align: center">Trois cafés,<br><span style="font-style: italic; color: #B5703A">trois caractères.</span></h2>
+    </div>
+<div style="background: #FFFFFF; border-radius: 22px; overflow: hidden; display: flex; flex-direction: row; align-items: stretch">
+  <div style="width: 190px; min-height: 190px; border-radius: 0 999px 999px 0; flex-shrink: 0; background: #EFE4D3; display: flex; align-items: center; justify-content: center; padding: 12px 0; box-sizing: border-box"><img src="assets/d17d87d3aa6fd86f7c442d30eff969a3.webp" alt="Sachet Batelier Éthiopie · Guji, 250 g" style="height: 170px; aspect-ratio: 700 / 988; display: block"></div>
+  <div style="padding: 22px 24px; display: flex; flex-direction: column; gap: 8px; justify-content: center; flex: 1">
+    <p style="margin: 0; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 700; color: #9A5B2B">Éthiopie · Guji</p>
+    <h3 style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100; font-weight: 700; font-size: 26px; line-height: 1.05; color: #1F3A4D">Le lumineux</h3>
+    <p style="margin: 0; font-size: 15px; line-height: 1.45; color: #2A1E17">Agrumes, jasmin, miel. Parfait en filtre.</p>
+    <div style="display: flex; align-items: baseline; gap: 10px; margin-top: 4px">
+      <span style="font-family: 'Fraunces', Georgia, serif; font-weight: 700; font-size: 26px; color: #1F3A4D">10,30 €</span>
+      <span style="font-size: 15px; color: #5A4A3E; text-decoration: line-through">12,90 €</span>
+      <span style="font-size: 13px; color: #5A4A3E">les 250 g</span>
+    </div>
+  </div>
+</div>
+<div style="background: #FFFFFF; border-radius: 22px; overflow: hidden; display: flex; flex-direction: row; align-items: stretch">
+  <div style="width: 190px; min-height: 190px; border-radius: 0 999px 999px 0; flex-shrink: 0; background: #EFE4D3; display: flex; align-items: center; justify-content: center; padding: 12px 0; box-sizing: border-box"><img src="assets/3399afc0a0d553294a0ccd2aa59e95f3.webp" alt="Sachet Batelier Colombie · Huila, 250 g" style="height: 170px; aspect-ratio: 700 / 988; display: block"></div>
+  <div style="padding: 22px 24px; display: flex; flex-direction: column; gap: 8px; justify-content: center; flex: 1">
+    <p style="margin: 0; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 700; color: #9A5B2B">Colombie · Huila</p>
+    <h3 style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100; font-weight: 700; font-size: 26px; line-height: 1.05; color: #1F3A4D">Le gourmand</h3>
+    <p style="margin: 0; font-size: 15px; line-height: 1.45; color: #2A1E17">Caramel, noisette, pomme cuite. Doux en espresso.</p>
+    <div style="display: flex; align-items: baseline; gap: 10px; margin-top: 4px">
+      <span style="font-family: 'Fraunces', Georgia, serif; font-weight: 700; font-size: 26px; color: #1F3A4D">9,50 €</span>
+      <span style="font-size: 15px; color: #5A4A3E; text-decoration: line-through">11,90 €</span>
+      <span style="font-size: 13px; color: #5A4A3E">les 250 g</span>
+    </div>
+  </div>
+</div>
+<div style="background: #FFFFFF; border-radius: 22px; overflow: hidden; display: flex; flex-direction: row; align-items: stretch">
+  <div style="width: 190px; min-height: 190px; border-radius: 0 999px 999px 0; flex-shrink: 0; background: #EFE4D3; display: flex; align-items: center; justify-content: center; padding: 12px 0; box-sizing: border-box"><img src="assets/019471ec51f22a6fbf2139659291e676.webp" alt="Sachet Batelier Brésil · Cerrado, 250 g" style="height: 170px; aspect-ratio: 700 / 988; display: block"></div>
+  <div style="padding: 22px 24px; display: flex; flex-direction: column; gap: 8px; justify-content: center; flex: 1">
+    <p style="margin: 0; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 700; color: #9A5B2B">Brésil · Cerrado</p>
+    <h3 style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100; font-weight: 700; font-size: 26px; line-height: 1.05; color: #1F3A4D">Le réconfortant</h3>
+    <p style="margin: 0; font-size: 15px; line-height: 1.45; color: #2A1E17">Chocolat noir, épices, céréales grillées. Idéal avec du lait.</p>
+    <div style="display: flex; align-items: baseline; gap: 10px; margin-top: 4px">
+      <span style="font-family: 'Fraunces', Georgia, serif; font-weight: 700; font-size: 26px; color: #1F3A4D">8,70 €</span>
+      <span style="font-size: 15px; color: #5A4A3E; text-decoration: line-through">10,90 €</span>
+      <span style="font-size: 13px; color: #5A4A3E">les 250 g</span>
+    </div>
+  </div>
+</div>
+  </div>
+
+  <div style="padding: 32px 40px 56px; display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center">
+    <a href="#" tabindex="-1" style="display: inline-block; background: #9A5B2B; color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 16px; padding: 15px 26px; border-radius: 999px">Je choisis mon café</a>
+    <p style="margin: 0; font-size: 14px; color: #5A4A3E">Offre valable jusqu'au dimanche 20 décembre, dans la limite des stocks.</p>
+  </div>
+
+  <div style="padding: 0 40px 56px">
+  <div style="background: #FFFFFF; border-radius: 40px; overflow: hidden; display: flex; flex-direction: row; align-items: stretch">
+    <div style="flex: 1; padding: 32px; display: flex; flex-direction: column; gap: 12px">
+      <h2 style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100, 'opsz' 144; font-weight: 700; font-size: 26px; line-height: 1.02; color: #1F3A4D">Aussi en boutique,<br>sur le quai.</h2>
+      <p style="margin: 0; font-size: 15px; line-height: 1.5; color: #2A1E17">Même prix au comptoir. On moud tes grains sur place, pour ta cafetière.</p>
+      <div style="display: flex; gap: 10px; align-items: flex-start; font-size: 14px; line-height: 1.45; color: #2A1E17"><span style="flex-shrink: 0; margin-top: 1px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#B5703A" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></span><span>8 quai des Mariniers<br>Mar → sam · 8 h – 18 h</span></div>
+    </div>
+    <img src="assets/b66f4b48e968b287f5f600fa2f8da1f7.webp" alt="Péniche amarrée le long d'un quai de Seine" style="width: 200px; height: auto; object-fit: cover; border-radius: 0; align-self: stretch">
+  </div>
+  </div>
+  <svg width="100%" height="36" viewBox="0 0 600 36" preserveAspectRatio="none" aria-hidden="true" style="display: block; margin-top: -1px; background: #1F3A4D"><path d="M0 0 H600 V14 C540 34 480 34 420 18 C360 2 300 2 240 18 C180 34 120 34 60 18 C36 12 18 10 0 14 Z" fill="#F4ECDF"></path></svg>
+
+  <div style="flex-grow: 1; background: #1F3A4D; color: #F4ECDF; padding: 32px 40px 40px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; text-align: center; font-size: 12px; line-height: 1.5">
+    <div style="display: flex; gap: 20px; margin-bottom: 4px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F4ECDF" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.6" fill="#F4ECDF"></circle></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F4ECDF" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"></path></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F4ECDF" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"></path><path d="M14 3c0 3 2 5 5 5"></path></svg></div>
+    <p style="margin: 0">Batelier · 8 quai des Mariniers, 78700 Conflans-Sainte-Honorine</p>
+    <p style="margin: 0">Tu reçois cet email parce que tu fais partie de l'équipage Batelier.<br><a href="#" tabindex="-1" style="color: #F4ECDF">Se désinscrire</a> · Concept, projet personnel</p>
+    <p style="margin: 0; color: #8FB8A8">Photos : Dmytro Korobka, Dilip Poddar (Unsplash) et Mockupbee (Pexels)</p>
+  </div>
+</div></div></div>
+        <figcaption class="sr">Email promo, version ordinateur, en entier</figcaption></figure>
+      <figure class="phone v-m"><div class="notch" aria-hidden="true"></div><div class="status" aria-hidden="true"><span>9:41</span><span class="bat"></span></div>
+        <div class="fit" data-w="375"><div class="mail"><div style="width: 375px; min-height: 0; box-sizing: border-box; background: #F4ECDF; color: #2A1E17; font-family: 'DM Sans', Arial, sans-serif; display: flex; flex-direction: column; overflow: hidden">
+  <div style="background: #FFFFFF; border-bottom: 1px solid #E6D9C4; padding: 14px 20px; display: flex; gap: 12px; align-items: center">
+    <div style="width: 40px; height: 40px; border-radius: 50%; background: #1F3A4D; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg width="26" height="17" viewBox="40 60 120 80" aria-hidden="true"><path d="M86 84 C82 78 90 74 86 68 M94 84 C90 78 98 74 94 68" fill="none" stroke="#B5703A" stroke-width="5" stroke-linecap="round"></path><rect x="86" y="88" width="9" height="16" fill="#F4ECDF"></rect><rect x="112" y="92" width="26" height="14" rx="2" fill="#F4ECDF"></rect><path d="M50 106 H152 L144 122 H60 Z" fill="#F4ECDF"></path></svg></div>
+    <div style="display: flex; flex-direction: column; gap: 2px; min-width: 0; flex: 1">
+      <p style="margin: 0; font-size: 13px; color: #2A1E17"><b>Batelier</b> <span style="color: #7A6A5E">· bonjour@batelier.cafe</span></p>
+      <p style="margin: 0; font-size: 14px; font-weight: 700; color: #1F3A4D; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">-20 % sur nos grains d'hiver, jusqu'à dimanche</p>
+      <p style="margin: 0; font-size: 13px; color: #7A6A5E; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Guji, Huila, Cerrado. Torréfiés cette semaine à Conflans.</p>
+    </div>
+  </div>
+
+  <div style="position: relative; background: #1F3A4D; overflow: hidden">
+    <img src="assets/3396a168f5635accf7a13ddcbf3cf012.webp" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+    <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(31,58,77,0.78) 0%, rgba(31,58,77,0.94) 70%, #1F3A4D 100%)"></div>
+    <div style="position: relative; padding: 24px 20px 30px; display: flex; flex-direction: column; gap: 26px">
+      <div style="display: flex; justify-content: space-between; align-items: center">
+        <div style="display: flex; align-items: center; gap: 8px"><svg width="40" height="26" viewBox="40 60 120 80" aria-hidden="true"><path d="M86 84 C82 78 90 74 86 68 M94 84 C90 78 98 74 94 68" fill="none" stroke="#B5703A" stroke-width="5" stroke-linecap="round"></path><rect x="86" y="88" width="9" height="16" fill="#F4ECDF"></rect><rect x="112" y="92" width="26" height="14" rx="2" fill="#F4ECDF"></rect><path d="M50 106 H152 L144 122 H60 Z" fill="#F4ECDF"></path></svg><span style="font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100; font-weight: 600; font-size: 24px; color: #F4ECDF">Batelier</span></div>
+        <div style="display: flex; gap: 12px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F4ECDF" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.6" fill="#F4ECDF"></circle></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F4ECDF" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"></path></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F4ECDF" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"></path><path d="M14 3c0 3 2 5 5 5"></path></svg></div>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 14px; align-items: center; text-align: center">
+        <p style="margin: 0; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 700; color: #8FB8A8">Offre de la semaine</p>
+        <h1 style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100, 'opsz' 144; font-weight: 700; font-size: 48px; line-height: 0.95; color: #F4ECDF">Nos grains d'hiver<br><span style="font-style: italic; color: #B5703A">à -20 %.</span></h1>
+        <p style="margin: 0; font-size: 17px; line-height: 1.45; color: #F4ECDF; max-width: 400px">Torréfiés cette semaine, à Conflans. Trois cafés pour les matins froids.</p>
+        <div style="margin-top: 4px"><a href="#" tabindex="-1" style="display: inline-block; background: #9A5B2B; color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 16px; padding: 15px 26px; border-radius: 999px">Je choisis mon café</a></div>
+      </div>
+    </div>
+  </div>
+  <div style="position: relative; margin-top: -1px; display: flex; justify-content: center; padding: 0 20px 0; background: linear-gradient(180deg, #1F3A4D 0%, #1F3A4D 46%, #F4ECDF 46%, #F4ECDF 100%)">
+    <div style="position: relative; width: 250px; aspect-ratio: 700 / 988">
+      <img src="assets/475a0d980034e68e87ec198f744b0d5a.webp" alt="Sachet de grains d'hiver Batelier, 250 g" style="position: absolute; inset: 0; width: 100%; height: 100%">
+      <div style="position: absolute; top: 8%; right: -34px; width: 108px; height: 108px; border-radius: 50%; background: #9A5B2B; border: 3px solid #F4ECDF; display: flex; flex-direction: column; align-items: center; justify-content: center; color: #FFFFFF; box-shadow: 0 8px 20px rgba(0,0,0,0.25)">
+        <span style="font-family: 'Fraunces', Georgia, serif; font-weight: 800; font-size: 31px; line-height: 1">-20 %</span>
+        <span style="font-size: 10px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase">cette semaine</span>
+      </div>
+    </div>
+  </div>
+
+  <div style="padding: 44px 20px 0; display: flex; flex-direction: column; gap: 16px">
+    <div style="display: flex; flex-direction: column; gap: 8px; align-items: center; text-align: center; margin-bottom: 8px">
+      <p style="margin: 0; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 700; color: #9A5B2B">La sélection d'hiver</p>
+      <h2 style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100, 'opsz' 144; font-weight: 700; font-size: 38px; line-height: 1.02; color: #1F3A4D; text-align: center">Trois cafés,<br><span style="font-style: italic; color: #B5703A">trois caractères.</span></h2>
+    </div>
+<div style="background: #FFFFFF; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column; align-items: stretch">
+  <div style="width: 100%; min-height: 200px; border-radius: 0 0 0 0; flex-shrink: 0; background: #EFE4D3; display: flex; align-items: center; justify-content: center; padding: 12px 0; box-sizing: border-box"><img src="assets/d17d87d3aa6fd86f7c442d30eff969a3.webp" alt="Sachet Batelier Éthiopie · Guji, 250 g" style="height: 176px; aspect-ratio: 700 / 988; display: block"></div>
+  <div style="padding: 22px 24px; display: flex; flex-direction: column; gap: 8px; justify-content: center; flex: 1">
+    <p style="margin: 0; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 700; color: #9A5B2B">Éthiopie · Guji</p>
+    <h3 style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100; font-weight: 700; font-size: 26px; line-height: 1.05; color: #1F3A4D">Le lumineux</h3>
+    <p style="margin: 0; font-size: 15px; line-height: 1.45; color: #2A1E17">Agrumes, jasmin, miel. Parfait en filtre.</p>
+    <div style="display: flex; align-items: baseline; gap: 10px; margin-top: 4px">
+      <span style="font-family: 'Fraunces', Georgia, serif; font-weight: 700; font-size: 26px; color: #1F3A4D">10,30 €</span>
+      <span style="font-size: 15px; color: #5A4A3E; text-decoration: line-through">12,90 €</span>
+      <span style="font-size: 13px; color: #5A4A3E">les 250 g</span>
+    </div>
+  </div>
+</div>
+<div style="background: #FFFFFF; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column; align-items: stretch">
+  <div style="width: 100%; min-height: 200px; border-radius: 0 0 0 0; flex-shrink: 0; background: #EFE4D3; display: flex; align-items: center; justify-content: center; padding: 12px 0; box-sizing: border-box"><img src="assets/3399afc0a0d553294a0ccd2aa59e95f3.webp" alt="Sachet Batelier Colombie · Huila, 250 g" style="height: 176px; aspect-ratio: 700 / 988; display: block"></div>
+  <div style="padding: 22px 24px; display: flex; flex-direction: column; gap: 8px; justify-content: center; flex: 1">
+    <p style="margin: 0; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 700; color: #9A5B2B">Colombie · Huila</p>
+    <h3 style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100; font-weight: 700; font-size: 26px; line-height: 1.05; color: #1F3A4D">Le gourmand</h3>
+    <p style="margin: 0; font-size: 15px; line-height: 1.45; color: #2A1E17">Caramel, noisette, pomme cuite. Doux en espresso.</p>
+    <div style="display: flex; align-items: baseline; gap: 10px; margin-top: 4px">
+      <span style="font-family: 'Fraunces', Georgia, serif; font-weight: 700; font-size: 26px; color: #1F3A4D">9,50 €</span>
+      <span style="font-size: 15px; color: #5A4A3E; text-decoration: line-through">11,90 €</span>
+      <span style="font-size: 13px; color: #5A4A3E">les 250 g</span>
+    </div>
+  </div>
+</div>
+<div style="background: #FFFFFF; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column; align-items: stretch">
+  <div style="width: 100%; min-height: 200px; border-radius: 0 0 0 0; flex-shrink: 0; background: #EFE4D3; display: flex; align-items: center; justify-content: center; padding: 12px 0; box-sizing: border-box"><img src="assets/019471ec51f22a6fbf2139659291e676.webp" alt="Sachet Batelier Brésil · Cerrado, 250 g" style="height: 176px; aspect-ratio: 700 / 988; display: block"></div>
+  <div style="padding: 22px 24px; display: flex; flex-direction: column; gap: 8px; justify-content: center; flex: 1">
+    <p style="margin: 0; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 700; color: #9A5B2B">Brésil · Cerrado</p>
+    <h3 style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100; font-weight: 700; font-size: 26px; line-height: 1.05; color: #1F3A4D">Le réconfortant</h3>
+    <p style="margin: 0; font-size: 15px; line-height: 1.45; color: #2A1E17">Chocolat noir, épices, céréales grillées. Idéal avec du lait.</p>
+    <div style="display: flex; align-items: baseline; gap: 10px; margin-top: 4px">
+      <span style="font-family: 'Fraunces', Georgia, serif; font-weight: 700; font-size: 26px; color: #1F3A4D">8,70 €</span>
+      <span style="font-size: 15px; color: #5A4A3E; text-decoration: line-through">10,90 €</span>
+      <span style="font-size: 13px; color: #5A4A3E">les 250 g</span>
+    </div>
+  </div>
+</div>
+  </div>
+
+  <div style="padding: 32px 20px 44px; display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center">
+    <a href="#" tabindex="-1" style="display: inline-block; background: #9A5B2B; color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 16px; padding: 15px 26px; border-radius: 999px">Je choisis mon café</a>
+    <p style="margin: 0; font-size: 14px; color: #5A4A3E">Offre valable jusqu'au dimanche 20 décembre, dans la limite des stocks.</p>
+  </div>
+
+  <div style="padding: 0 20px 44px">
+  <div style="background: #FFFFFF; border-radius: 40px; overflow: hidden; display: flex; flex-direction: column; align-items: stretch">
+    <div style="flex: 1; padding: 32px; display: flex; flex-direction: column; gap: 12px">
+      <h2 style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100, 'opsz' 144; font-weight: 700; font-size: 26px; line-height: 1.02; color: #1F3A4D">Aussi en boutique,<br>sur le quai.</h2>
+      <p style="margin: 0; font-size: 15px; line-height: 1.5; color: #2A1E17">Même prix au comptoir. On moud tes grains sur place, pour ta cafetière.</p>
+      <div style="display: flex; gap: 10px; align-items: flex-start; font-size: 14px; line-height: 1.45; color: #2A1E17"><span style="flex-shrink: 0; margin-top: 1px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#B5703A" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></span><span>8 quai des Mariniers<br>Mar → sam · 8 h – 18 h</span></div>
+    </div>
+    <img src="assets/b66f4b48e968b287f5f600fa2f8da1f7.webp" alt="Péniche amarrée le long d'un quai de Seine" style="width: 100%; height: 200px; object-fit: cover; border-radius: 0; align-self: stretch">
+  </div>
+  </div>
+  <svg width="100%" height="36" viewBox="0 0 600 36" preserveAspectRatio="none" aria-hidden="true" style="display: block; margin-top: -1px; background: #1F3A4D"><path d="M0 0 H600 V14 C540 34 480 34 420 18 C360 2 300 2 240 18 C180 34 120 34 60 18 C36 12 18 10 0 14 Z" fill="#F4ECDF"></path></svg>
+
+  <div style="flex-grow: 1; background: #1F3A4D; color: #F4ECDF; padding: 32px 20px 40px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; text-align: center; font-size: 12px; line-height: 1.5">
+    <div style="display: flex; gap: 20px; margin-bottom: 4px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F4ECDF" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.6" fill="#F4ECDF"></circle></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F4ECDF" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"></path></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F4ECDF" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"></path><path d="M14 3c0 3 2 5 5 5"></path></svg></div>
+    <p style="margin: 0">Batelier · 8 quai des Mariniers, 78700 Conflans-Sainte-Honorine</p>
+    <p style="margin: 0">Tu reçois cet email parce que tu fais partie de l'équipage Batelier.<br><a href="#" tabindex="-1" style="color: #F4ECDF">Se désinscrire</a> · Concept, projet personnel</p>
+    <p style="margin: 0; color: #8FB8A8">Photos : Dmytro Korobka, Dilip Poddar (Unsplash) et Mockupbee (Pexels)</p>
+  </div>
+</div></div></div>
+        <figcaption class="sr">Email promo, version téléphone, en entier</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="stop" id="newsletter" aria-labelledby="h-newsletter">
+  <div class="stop-in">
+    <div class="side">
+      <p class="kick">Escale 3 · La newsletter</p>
+      <h2 id="h-newsletter">Les nouvelles<br><em>du quai.</em></h2>
+      <p class="lead">Le rendez-vous du mois&nbsp;: l’origine mise en avant, le mot du torréfacteur, l’atelier latte art, le menu de Noël et les avis clients.</p>
+      <div class="subject"><span>Objet</span>L’Éthiopie débarque au quai</div>
+      <ul class="pts"><li>Le sachet sur un podium, sous une arche Bleu Seine.</li><li>La fiche technique du café en bulles autour du produit.</li><li>Un code abonnés valable après la promo, pour que les deux offres ne se chevauchent pas.</li><li>Des avis clients décalés, pour garder du mouvement jusqu’en bas.</li></ul>
+      <div class="switch" role="group" aria-label="Version affichée">
+        <button type="button" data-v="d" aria-pressed="true">Ordinateur</button>
+        <button type="button" data-v="m" aria-pressed="false">Téléphone</button>
+      </div>
+    </div>
+    <div class="stage" data-view="d">
+      <figure class="win v-d"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>Boîte de réception</span></div>
+        <div class="fit" data-w="600"><div class="mail"><div style="width: 600px; min-height: 0; box-sizing: border-box; background: #F4ECDF; color: #2A1E17; font-family: 'DM Sans', Arial, sans-serif; display: flex; flex-direction: column; overflow: hidden">
+  <div style="background: #FFFFFF; border-bottom: 1px solid #E6D9C4; padding: 14px 40px; display: flex; gap: 12px; align-items: center">
+    <div style="width: 40px; height: 40px; border-radius: 50%; background: #1F3A4D; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg width="26" height="17" viewBox="40 60 120 80" aria-hidden="true"><path d="M86 84 C82 78 90 74 86 68 M94 84 C90 78 98 74 94 68" fill="none" stroke="#B5703A" stroke-width="5" stroke-linecap="round"></path><rect x="86" y="88" width="9" height="16" fill="#F4ECDF"></rect><rect x="112" y="92" width="26" height="14" rx="2" fill="#F4ECDF"></rect><path d="M50 106 H152 L144 122 H60 Z" fill="#F4ECDF"></path></svg></div>
+    <div style="display: flex; flex-direction: column; gap: 2px; min-width: 0; flex: 1">
+      <p style="margin: 0; font-size: 13px; color: #2A1E17"><b>Batelier</b> <span style="color: #7A6A5E">· bonjour@batelier.cafe</span></p>
+      <p style="margin: 0; font-size: 14px; font-weight: 700; color: #1F3A4D; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">L'Éthiopie débarque au quai</p>
+      <p style="margin: 0; font-size: 13px; color: #7A6A5E; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Yirgacheffe, atelier latte art et menu de Noël.</p>
+    </div>
+  </div>
+
+  <div style="position: relative; background: #1F3A4D; overflow: hidden">
+    <img src="assets/b94a381947285f28bb3452dcc99078b8.webp" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+    <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(31,58,77,0.80) 0%, rgba(31,58,77,0.95) 75%, #1F3A4D 100%)"></div>
+    <div style="position: relative; padding: 24px 40px 130px; display: flex; flex-direction: column; gap: 26px">
+      <div style="display: flex; justify-content: space-between; align-items: center">
+        <div style="display: flex; align-items: center; gap: 8px"><svg width="40" height="26" viewBox="40 60 120 80" aria-hidden="true"><path d="M86 84 C82 78 90 74 86 68 M94 84 C90 78 98 74 94 68" fill="none" stroke="#B5703A" stroke-width="5" stroke-linecap="round"></path><rect x="86" y="88" width="9" height="16" fill="#F4ECDF"></rect><rect x="112" y="92" width="26" height="14" rx="2" fill="#F4ECDF"></rect><path d="M50 106 H152 L144 122 H60 Z" fill="#F4ECDF"></path></svg><span style="font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100; font-weight: 600; font-size: 24px; color: #F4ECDF">Batelier</span></div>
+        <div style="display: flex; gap: 12px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F4ECDF" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.6" fill="#F4ECDF"></circle></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F4ECDF" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"></path></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F4ECDF" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"></path><path d="M14 3c0 3 2 5 5 5"></path></svg></div>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 14px; align-items: center; text-align: center">
+        <p style="margin: 0; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 700; color: #8FB8A8">Les nouvelles du quai · Décembre</p>
+        <h1 style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100, 'opsz' 144; font-weight: 700; font-size: 60px; line-height: 0.95; color: #F4ECDF">L'Éthiopie<br><span style="font-style: italic; color: #B5703A">débarque au quai.</span></h1>
+        <p style="margin: 0; font-size: 17px; line-height: 1.45; color: #F4ECDF; max-width: 400px">Notre origine du mois. Florale, fruitée, lumineuse.</p>
+      </div>
+    </div>
+  </div>
+
+  <div style="position: relative; margin: -100px 40px 0; background: #1F3A4D; border-radius: 40px; overflow: hidden; display: flex; flex-direction: column; align-items: center; text-align: center; box-shadow: 0 14px 30px rgba(42,30,23,0.18)">
+    <div style="position: relative; width: 100%; height: 427px; background: #9A5B2B">
+      <img src="assets/4f43903869204143e1ed13aacbd9ed7b.webp" alt="Sachet Batelier Éthiopie Yirgacheffe posé sur un podium devant une arche Bleu Seine" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center center; display: block">
+      <div style="display: block"><svg width="520" height="427" viewBox="0 0 520 427" aria-hidden="true" style="position: absolute; inset: 0">
+<g fill="none" stroke="#B5703A" stroke-width="2.5" stroke-dasharray="4 4">
+<path d="M154 140 H170 L196 160"></path><path d="M154 290 H170 L196 300"></path>
+<path d="M366 160 H350 L326 180"></path><path d="M366 310 H350 L326 320"></path></g>
+<circle cx="196" cy="160" r="5" fill="#FFFFFF" stroke="#B5703A" stroke-width="2.5"></circle><circle cx="196" cy="300" r="5" fill="#FFFFFF" stroke="#B5703A" stroke-width="2.5"></circle><circle cx="326" cy="180" r="5" fill="#FFFFFF" stroke="#B5703A" stroke-width="2.5"></circle><circle cx="326" cy="320" r="5" fill="#FFFFFF" stroke="#B5703A" stroke-width="2.5"></circle></svg>
+        <div style="position: absolute; left: 16px; top: 112px; width: 138px; box-sizing: border-box; background: #FFFFFF; border-radius: 18px; padding: 10px 14px; box-shadow: 0 6px 16px rgba(42,30,23,0.12); text-align: left">
+      <p style="margin: 0; font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 700; color: #9A5B2B">Altitude</p>
+      <p style="margin: 2px 0 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100; font-weight: 700; font-size: 18px; line-height: 1.1; color: #1F3A4D">2 000 m</p></div>
+        <div style="position: absolute; left: 16px; top: 262px; width: 138px; box-sizing: border-box; background: #FFFFFF; border-radius: 18px; padding: 10px 14px; box-shadow: 0 6px 16px rgba(42,30,23,0.12); text-align: left">
+      <p style="margin: 0; font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 700; color: #9A5B2B">Process</p>
+      <p style="margin: 2px 0 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100; font-weight: 700; font-size: 18px; line-height: 1.1; color: #1F3A4D">Lavé</p></div>
+        <div style="position: absolute; right: 16px; top: 132px; width: 138px; box-sizing: border-box; background: #FFFFFF; border-radius: 18px; padding: 10px 14px; box-shadow: 0 6px 16px rgba(42,30,23,0.12); text-align: left">
+      <p style="margin: 0; font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 700; color: #9A5B2B">Notes</p>
+      <p style="margin: 2px 0 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100; font-weight: 700; font-size: 18px; line-height: 1.1; color: #1F3A4D">Bergamote, pêche</p></div>
+        <div style="position: absolute; right: 16px; top: 282px; width: 138px; box-sizing: border-box; background: #FFFFFF; border-radius: 18px; padding: 10px 14px; box-shadow: 0 6px 16px rgba(42,30,23,0.12); text-align: left">
+      <p style="margin: 0; font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 700; color: #9A5B2B">Idéal en</p>
+      <p style="margin: 2px 0 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100; font-weight: 700; font-size: 18px; line-height: 1.1; color: #1F3A4D">Filtre · V60</p></div>
+      </div>
+    </div>
+    <div style="padding: 32px 40px 40px; display: flex; flex-direction: column; align-items: center; gap: 20px">
+    <div style="display: none; flex-wrap: wrap; justify-content: center; gap: 8px"><div style="background: #F4ECDF; border-radius: 999px; padding: 8px 14px; font-size: 13px; color: #2A1E17"><b style="color: #9A5B2B">Altitude</b> 2 000 m</div><div style="background: #F4ECDF; border-radius: 999px; padding: 8px 14px; font-size: 13px; color: #2A1E17"><b style="color: #9A5B2B">Process</b> Lavé</div><div style="background: #F4ECDF; border-radius: 999px; padding: 8px 14px; font-size: 13px; color: #2A1E17"><b style="color: #9A5B2B">Notes</b> bergamote, pêche</div><div style="background: #F4ECDF; border-radius: 999px; padding: 8px 14px; font-size: 13px; color: #2A1E17"><b style="color: #9A5B2B">Idéal</b> filtre, V60</div></div>
+    <h2 style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100, 'opsz' 144; font-weight: 700; font-size: 34px; line-height: 1.02; color: #F4ECDF; text-align: center">Yirgacheffe,<br><span style="font-style: italic; color: #B5703A">le café qui réveille.</span></h2>
+    <div style="border: 2px dashed #8FB8A8; border-radius: 999px; padding: 12px 22px; display: flex; flex-direction: column; align-items: center; gap: 2px">
+      <span style="font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 700; color: #8FB8A8">Code abonnés · -10&nbsp;%</span>
+      <span style="font-family: 'Fraunces', Georgia, serif; font-weight: 800; font-size: 26px; letter-spacing: 0.08em; color: #F4ECDF">QUAI10</span>
+    </div>
+    <a href="#" tabindex="-1" style="display: inline-block; background: #9A5B2B; color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 16px; padding: 15px 26px; border-radius: 999px">Je goûte l'Éthiopie</a>
+    <p style="margin: 0; font-size: 13px; color: #C9D6DD">Valable du 21 au 31 décembre, en ligne et au&nbsp;comptoir.</p>
+    </div>
+  </div>
+
+  <div style="padding: 56px 40px 0">
+    <div style="background: #FFFFFF; border-radius: 40px; padding: 32px 36px; display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center">
+      <div style="width: 92px; height: 92px; border-radius: 50%; overflow: hidden; background: #B5703A; border: 4px solid #8FB8A8"><img src="assets/7ca92c44af5a155b481fd67c03d7568b.webp" alt="Torréfacteur au travail" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+      <p style="margin: 0; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 700; color: #9A5B2B">Le mot du torréfacteur</p>
+      <p style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100; font-style: italic; font-weight: 500; font-size: 22px; line-height: 1.3; color: #1F3A4D">« Je l'ai goûté en août, j'ai attendu trois mois. On le torréfie doux, pour garder la fleur. »</p>
+      <p style="margin: 0; font-size: 14px; font-weight: 700; color: #2A1E17">Lucien Marchal, torréfacteur chez Batelier</p>
+    </div>
+  </div>
+
+  <div style="padding: 24px 40px 0">
+    <div style="position: relative; background: #2A1E17; border-radius: 40px; overflow: hidden; display: flex; flex-direction: row; align-items: center">
+      <div style="width: 220px; height: 340px; flex-shrink: 0; overflow: hidden; border-radius: 0 999px 999px 0; background: #B5703A"><img src="assets/40b18991ea8d835ee50d3b514a42a629.webp" alt="Barista versant du lait pour un latte art" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+      <div style="flex: 1; padding: 32px 36px; display: flex; flex-direction: column; gap: 12px; align-items: flex-start; color: #F4ECDF">
+        <p style="margin: 0; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 700; color: #8FB8A8">Atelier latte art</p>
+        <h2 style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100, 'opsz' 144; font-weight: 700; font-size: 30px; line-height: 1.02; color: #F4ECDF">Dessine ton<br><span style="font-style: italic; color: #B5703A">premier cœur.</span></h2>
+        <div style="border: 2px dashed #8FB8A8; border-radius: 999px; padding: 8px 16px; font-size: 13px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #8FB8A8">Sam. 19 déc. · 10 h</div>
+        <p style="margin: 0; font-size: 15px; line-height: 1.45">1 h 30 au comptoir.<br>8 places · 25&nbsp;€ par personne.</p>
+        <a href="#" tabindex="-1" style="display: inline-block; background: #9A5B2B; color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 16px; padding: 15px 26px; border-radius: 999px">Je réserve ma place</a>
+      </div>
+    </div>
+  </div>
+
+  <div style="position: relative; padding: 56px 40px 0; display: flex; flex-direction: column; align-items: center; gap: 24px">
+    <div style="display: block; position: absolute; right: -50px; top: 20px; width: 130px; height: 130px; border-radius: 50%; overflow: hidden; background: #B5703A"><img src="assets/bb85936892f842c35e8433998dfacb8e.webp" alt="" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+    <div style="display: flex; flex-direction: column; gap: 8px; align-items: center; text-align: center">
+      <p style="margin: 0; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 700; color: #9A5B2B">Le menu de Noël</p>
+      <h2 style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100, 'opsz' 144; font-weight: 700; font-size: 38px; line-height: 1.02; color: #1F3A4D; text-align: center">Choisis<br><span style="font-style: italic; color: #B5703A">ta douceur.</span></h2>
+    </div>
+    <div style="display: flex; justify-content: center; gap: 20px">
+      <div style="width: 150px; display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center">
+      <div style="width: 140px; height: 140px; border-radius: 50%; overflow: hidden; background: #B5703A; border: 5px solid #FFFFFF; box-shadow: 0 10px 22px rgba(42,30,23,0.18)"><img src="assets/256a3575cadc84659af2c109ff1d7ece.webp" alt="Chocolat chaud à la cannelle" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+      <p style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100; font-weight: 700; font-size: 19px; line-height: 1.1; color: #1F3A4D">Chocolat cannelle</p>
+      <span style="background: #1F3A4D; color: #F4ECDF; border-radius: 999px; padding: 4px 12px; font-size: 13px; font-weight: 700">4,50 €</span></div>
+      <div style="width: 150px; display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center">
+      <div style="width: 140px; height: 140px; border-radius: 50%; overflow: hidden; background: #B5703A; border: 5px solid #FFFFFF; box-shadow: 0 10px 22px rgba(42,30,23,0.18)"><img src="assets/3bfadf189879f0577b82b3154bbd8339.webp" alt="Latte au pain d'épices" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+      <p style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100; font-weight: 700; font-size: 19px; line-height: 1.1; color: #1F3A4D">Latte pain d'épices</p>
+      <span style="background: #1F3A4D; color: #F4ECDF; border-radius: 999px; padding: 4px 12px; font-size: 13px; font-weight: 700">4,80 €</span></div>
+      <div style="width: 150px; display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center">
+      <div style="width: 140px; height: 140px; border-radius: 50%; overflow: hidden; background: #B5703A; border: 5px solid #FFFFFF; box-shadow: 0 10px 22px rgba(42,30,23,0.18)"><img src="assets/926a4a21e86a4df28345d5291393f09b.webp" alt="Croissants pralinés" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+      <p style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100; font-weight: 700; font-size: 19px; line-height: 1.1; color: #1F3A4D">Croissant praliné</p>
+      <span style="background: #1F3A4D; color: #F4ECDF; border-radius: 999px; padding: 4px 12px; font-size: 13px; font-weight: 700">3,20 €</span></div>
+    </div>
+    <a href="#" tabindex="-1" style="font-weight: 700; font-size: 15px; color: #9A5B2B">Voir toute la carte →</a>
+  </div>
+
+  <div style="position: relative; padding: 56px 40px 56px; display: flex; flex-direction: column; gap: 16px">
+    <div style="display: block; position: absolute; left: -60px; bottom: 40px; width: 120px; height: 120px; border-radius: 50%; overflow: hidden; background: #B5703A"><img src="assets/d0b75fce60420de4f9e0a3398b281542.webp" alt="" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+    <div style="display: flex; flex-direction: column; gap: 8px; align-items: center; text-align: center; margin-bottom: 8px">
+      <p style="margin: 0; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 700; color: #9A5B2B">Ce qu'ils en disent</p>
+      <h2 style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100, 'opsz' 144; font-weight: 700; font-size: 38px; line-height: 1.02; color: #1F3A4D; text-align: center">Le quai<br><span style="font-style: italic; color: #B5703A">a parlé.</span></h2>
+    </div>
+    <div style="position: relative; align-self: flex-start; max-width: 440px; background: #FFFFFF; border-radius: 28px; padding: 20px 22px; display: flex; gap: 14px; align-items: flex-start; box-shadow: 0 6px 16px rgba(42,30,23,0.06)">
+      <div style="width: 48px; height: 48px; border-radius: 50%; background: #9A5B2B; color: #F4ECDF; display: flex; align-items: center; justify-content: center; font-family: 'Fraunces', Georgia, serif; font-weight: 700; font-size: 18px; flex-shrink: 0">C</div>
+      <div style="display: flex; flex-direction: column; gap: 4px">
+        <span style="color: #B5703A; font-size: 16px; letter-spacing: 2px">★★★★★</span>
+        <p style="margin: 0; font-size: 15px; line-height: 1.45; color: #2A1E17">« Le Yirgacheffe en V60, c'est mon nouveau rituel. »</p>
+        <p style="margin: 0; font-size: 13px; font-weight: 700; color: #1F3A4D">Camille, habituée du samedi</p>
+      </div></div>
+    <div style="position: relative; align-self: flex-end; max-width: 440px; background: #FFFFFF; border-radius: 28px; padding: 20px 22px; display: flex; gap: 14px; align-items: flex-start; box-shadow: 0 6px 16px rgba(42,30,23,0.06)">
+      <div style="width: 48px; height: 48px; border-radius: 50%; background: #1F3A4D; color: #F4ECDF; display: flex; align-items: center; justify-content: center; font-family: 'Fraunces', Georgia, serif; font-weight: 700; font-size: 18px; flex-shrink: 0">K</div>
+      <div style="display: flex; flex-direction: column; gap: 4px">
+        <span style="color: #B5703A; font-size: 16px; letter-spacing: 2px">★★★★★</span>
+        <p style="margin: 0; font-size: 15px; line-height: 1.45; color: #2A1E17">« Meilleur flat white de Conflans. Et on te reconnaît. »</p>
+        <p style="margin: 0; font-size: 13px; font-weight: 700; color: #1F3A4D">Karim, voisin du quai</p>
+      </div></div>
+    <div style="position: relative; align-self: flex-start; max-width: 440px; background: #FFFFFF; border-radius: 28px; padding: 20px 22px; display: flex; gap: 14px; align-items: flex-start; box-shadow: 0 6px 16px rgba(42,30,23,0.06)">
+      <div style="width: 48px; height: 48px; border-radius: 50%; background: #2A1E17; color: #F4ECDF; display: flex; align-items: center; justify-content: center; font-family: 'Fraunces', Georgia, serif; font-weight: 700; font-size: 18px; flex-shrink: 0">L</div>
+      <div style="display: flex; flex-direction: column; gap: 4px">
+        <span style="color: #B5703A; font-size: 16px; letter-spacing: 2px">★★★★★</span>
+        <p style="margin: 0; font-size: 15px; line-height: 1.45; color: #2A1E17">« Mon cœur ressemble à une tulipe. J'y retourne. »</p>
+        <p style="margin: 0; font-size: 13px; font-weight: 700; color: #1F3A4D">Léa, venue pour l'atelier</p>
+      </div></div>
+  </div>
+
+  <svg width="100%" height="36" viewBox="0 0 600 36" preserveAspectRatio="none" aria-hidden="true" style="display: block; margin-top: -1px; background: #1F3A4D"><path d="M0 0 H600 V14 C540 34 480 34 420 18 C360 2 300 2 240 18 C180 34 120 34 60 18 C36 12 18 10 0 14 Z" fill="#F4ECDF"></path></svg>
+  <div style="flex-grow: 1; background: #1F3A4D; color: #F4ECDF; padding: 32px 40px 40px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; text-align: center; font-size: 12px; line-height: 1.5">
+    <div style="display: flex; gap: 20px; margin-bottom: 4px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F4ECDF" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.6" fill="#F4ECDF"></circle></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F4ECDF" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"></path></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F4ECDF" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"></path><path d="M14 3c0 3 2 5 5 5"></path></svg></div>
+    <p style="margin: 0">Batelier · 8 quai des Mariniers, 78700 Conflans-Sainte-Honorine</p>
+    <p style="margin: 0">Tu reçois cet email parce que tu fais partie de l'équipage Batelier.<br><a href="#" tabindex="-1" style="color: #F4ECDF">Se désinscrire</a> · Concept, projet personnel</p>
+    <p style="margin: 0; color: #8FB8A8">Photos : Hannah Busing, Zoshua Colah, SarahCreates, Wenceslao Moya, Rachael Gorjestani, Jonas Jacobsson, Sergio Arze, Matthew Feeney, Maria Kovalets, Gustavo Sánchez (Unsplash) et Mockupbee (Pexels)</p>
+  </div>
+</div></div></div>
+        <figcaption class="sr">Email newsletter, version ordinateur, en entier</figcaption></figure>
+      <figure class="phone v-m"><div class="notch" aria-hidden="true"></div><div class="status" aria-hidden="true"><span>9:41</span><span class="bat"></span></div>
+        <div class="fit" data-w="375"><div class="mail"><div style="width: 375px; min-height: 0; box-sizing: border-box; background: #F4ECDF; color: #2A1E17; font-family: 'DM Sans', Arial, sans-serif; display: flex; flex-direction: column; overflow: hidden">
+  <div style="background: #FFFFFF; border-bottom: 1px solid #E6D9C4; padding: 14px 20px; display: flex; gap: 12px; align-items: center">
+    <div style="width: 40px; height: 40px; border-radius: 50%; background: #1F3A4D; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg width="26" height="17" viewBox="40 60 120 80" aria-hidden="true"><path d="M86 84 C82 78 90 74 86 68 M94 84 C90 78 98 74 94 68" fill="none" stroke="#B5703A" stroke-width="5" stroke-linecap="round"></path><rect x="86" y="88" width="9" height="16" fill="#F4ECDF"></rect><rect x="112" y="92" width="26" height="14" rx="2" fill="#F4ECDF"></rect><path d="M50 106 H152 L144 122 H60 Z" fill="#F4ECDF"></path></svg></div>
+    <div style="display: flex; flex-direction: column; gap: 2px; min-width: 0; flex: 1">
+      <p style="margin: 0; font-size: 13px; color: #2A1E17"><b>Batelier</b> <span style="color: #7A6A5E">· bonjour@batelier.cafe</span></p>
+      <p style="margin: 0; font-size: 14px; font-weight: 700; color: #1F3A4D; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">L'Éthiopie débarque au quai</p>
+      <p style="margin: 0; font-size: 13px; color: #7A6A5E; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Yirgacheffe, atelier latte art et menu de Noël.</p>
+    </div>
+  </div>
+
+  <div style="position: relative; background: #1F3A4D; overflow: hidden">
+    <img src="assets/b94a381947285f28bb3452dcc99078b8.webp" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+    <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(31,58,77,0.80) 0%, rgba(31,58,77,0.95) 75%, #1F3A4D 100%)"></div>
+    <div style="position: relative; padding: 24px 20px 110px; display: flex; flex-direction: column; gap: 26px">
+      <div style="display: flex; justify-content: space-between; align-items: center">
+        <div style="display: flex; align-items: center; gap: 8px"><svg width="40" height="26" viewBox="40 60 120 80" aria-hidden="true"><path d="M86 84 C82 78 90 74 86 68 M94 84 C90 78 98 74 94 68" fill="none" stroke="#B5703A" stroke-width="5" stroke-linecap="round"></path><rect x="86" y="88" width="9" height="16" fill="#F4ECDF"></rect><rect x="112" y="92" width="26" height="14" rx="2" fill="#F4ECDF"></rect><path d="M50 106 H152 L144 122 H60 Z" fill="#F4ECDF"></path></svg><span style="font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100; font-weight: 600; font-size: 24px; color: #F4ECDF">Batelier</span></div>
+        <div style="display: flex; gap: 12px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F4ECDF" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.6" fill="#F4ECDF"></circle></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F4ECDF" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"></path></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F4ECDF" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"></path><path d="M14 3c0 3 2 5 5 5"></path></svg></div>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 14px; align-items: center; text-align: center">
+        <p style="margin: 0; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 700; color: #8FB8A8">Les nouvelles du quai · Décembre</p>
+        <h1 style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100, 'opsz' 144; font-weight: 700; font-size: 40px; line-height: 0.95; color: #F4ECDF">L'Éthiopie<br><span style="font-style: italic; color: #B5703A">débarque au quai.</span></h1>
+        <p style="margin: 0; font-size: 17px; line-height: 1.45; color: #F4ECDF; max-width: 400px">Notre origine du mois. Florale, fruitée, lumineuse.</p>
+      </div>
+    </div>
+  </div>
+
+  <div style="position: relative; margin: -80px 20px 0; background: #1F3A4D; border-radius: 40px; overflow: hidden; display: flex; flex-direction: column; align-items: center; text-align: center; box-shadow: 0 14px 30px rgba(42,30,23,0.18)">
+    <div style="position: relative; width: 100%; height: 320px; background: #9A5B2B">
+      <img src="assets/4f43903869204143e1ed13aacbd9ed7b.webp" alt="Sachet Batelier Éthiopie Yirgacheffe posé sur un podium devant une arche Bleu Seine" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center center; display: block">
+      <div style="display: none"><svg width="520" height="427" viewBox="0 0 520 427" aria-hidden="true" style="position: absolute; inset: 0">
+<g fill="none" stroke="#B5703A" stroke-width="2.5" stroke-dasharray="4 4">
+<path d="M154 140 H170 L196 160"></path><path d="M154 290 H170 L196 300"></path>
+<path d="M366 160 H350 L326 180"></path><path d="M366 310 H350 L326 320"></path></g>
+<circle cx="196" cy="160" r="5" fill="#FFFFFF" stroke="#B5703A" stroke-width="2.5"></circle><circle cx="196" cy="300" r="5" fill="#FFFFFF" stroke="#B5703A" stroke-width="2.5"></circle><circle cx="326" cy="180" r="5" fill="#FFFFFF" stroke="#B5703A" stroke-width="2.5"></circle><circle cx="326" cy="320" r="5" fill="#FFFFFF" stroke="#B5703A" stroke-width="2.5"></circle></svg>
+        <div style="position: absolute; left: 16px; top: 112px; width: 138px; box-sizing: border-box; background: #FFFFFF; border-radius: 18px; padding: 10px 14px; box-shadow: 0 6px 16px rgba(42,30,23,0.12); text-align: left">
+      <p style="margin: 0; font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 700; color: #9A5B2B">Altitude</p>
+      <p style="margin: 2px 0 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100; font-weight: 700; font-size: 18px; line-height: 1.1; color: #1F3A4D">2 000 m</p></div>
+        <div style="position: absolute; left: 16px; top: 262px; width: 138px; box-sizing: border-box; background: #FFFFFF; border-radius: 18px; padding: 10px 14px; box-shadow: 0 6px 16px rgba(42,30,23,0.12); text-align: left">
+      <p style="margin: 0; font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 700; color: #9A5B2B">Process</p>
+      <p style="margin: 2px 0 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100; font-weight: 700; font-size: 18px; line-height: 1.1; color: #1F3A4D">Lavé</p></div>
+        <div style="position: absolute; right: 16px; top: 132px; width: 138px; box-sizing: border-box; background: #FFFFFF; border-radius: 18px; padding: 10px 14px; box-shadow: 0 6px 16px rgba(42,30,23,0.12); text-align: left">
+      <p style="margin: 0; font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 700; color: #9A5B2B">Notes</p>
+      <p style="margin: 2px 0 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100; font-weight: 700; font-size: 18px; line-height: 1.1; color: #1F3A4D">Bergamote, pêche</p></div>
+        <div style="position: absolute; right: 16px; top: 282px; width: 138px; box-sizing: border-box; background: #FFFFFF; border-radius: 18px; padding: 10px 14px; box-shadow: 0 6px 16px rgba(42,30,23,0.12); text-align: left">
+      <p style="margin: 0; font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 700; color: #9A5B2B">Idéal en</p>
+      <p style="margin: 2px 0 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100; font-weight: 700; font-size: 18px; line-height: 1.1; color: #1F3A4D">Filtre · V60</p></div>
+      </div>
+    </div>
+    <div style="padding: 32px 20px 40px; display: flex; flex-direction: column; align-items: center; gap: 20px">
+    <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 8px"><div style="background: #F4ECDF; border-radius: 999px; padding: 8px 14px; font-size: 13px; color: #2A1E17"><b style="color: #9A5B2B">Altitude</b> 2 000 m</div><div style="background: #F4ECDF; border-radius: 999px; padding: 8px 14px; font-size: 13px; color: #2A1E17"><b style="color: #9A5B2B">Process</b> Lavé</div><div style="background: #F4ECDF; border-radius: 999px; padding: 8px 14px; font-size: 13px; color: #2A1E17"><b style="color: #9A5B2B">Notes</b> bergamote, pêche</div><div style="background: #F4ECDF; border-radius: 999px; padding: 8px 14px; font-size: 13px; color: #2A1E17"><b style="color: #9A5B2B">Idéal</b> filtre, V60</div></div>
+    <h2 style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100, 'opsz' 144; font-weight: 700; font-size: 34px; line-height: 1.02; color: #F4ECDF; text-align: center">Yirgacheffe,<br><span style="font-style: italic; color: #B5703A">le café qui réveille.</span></h2>
+    <div style="border: 2px dashed #8FB8A8; border-radius: 999px; padding: 12px 22px; display: flex; flex-direction: column; align-items: center; gap: 2px">
+      <span style="font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 700; color: #8FB8A8">Code abonnés · -10&nbsp;%</span>
+      <span style="font-family: 'Fraunces', Georgia, serif; font-weight: 800; font-size: 26px; letter-spacing: 0.08em; color: #F4ECDF">QUAI10</span>
+    </div>
+    <a href="#" tabindex="-1" style="display: inline-block; background: #9A5B2B; color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 16px; padding: 15px 26px; border-radius: 999px">Je goûte l'Éthiopie</a>
+    <p style="margin: 0; font-size: 13px; color: #C9D6DD">Valable du 21 au 31 décembre, en ligne et au&nbsp;comptoir.</p>
+    </div>
+  </div>
+
+  <div style="padding: 44px 20px 0">
+    <div style="background: #FFFFFF; border-radius: 40px; padding: 32px 24px; display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center">
+      <div style="width: 92px; height: 92px; border-radius: 50%; overflow: hidden; background: #B5703A; border: 4px solid #8FB8A8"><img src="assets/7ca92c44af5a155b481fd67c03d7568b.webp" alt="Torréfacteur au travail" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+      <p style="margin: 0; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 700; color: #9A5B2B">Le mot du torréfacteur</p>
+      <p style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100; font-style: italic; font-weight: 500; font-size: 22px; line-height: 1.3; color: #1F3A4D">« Je l'ai goûté en août, j'ai attendu trois mois. On le torréfie doux, pour garder la fleur. »</p>
+      <p style="margin: 0; font-size: 14px; font-weight: 700; color: #2A1E17">Lucien Marchal, torréfacteur chez Batelier</p>
+    </div>
+  </div>
+
+  <div style="padding: 24px 20px 0">
+    <div style="position: relative; background: #2A1E17; border-radius: 40px; overflow: hidden; display: flex; flex-direction: column; align-items: center">
+      <div style="width: 100%; height: 200px; flex-shrink: 0; overflow: hidden; border-radius: 0; background: #B5703A"><img src="assets/40b18991ea8d835ee50d3b514a42a629.webp" alt="Barista versant du lait pour un latte art" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+      <div style="flex: 1; padding: 32px 24px; display: flex; flex-direction: column; gap: 12px; align-items: flex-start; color: #F4ECDF">
+        <p style="margin: 0; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 700; color: #8FB8A8">Atelier latte art</p>
+        <h2 style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100, 'opsz' 144; font-weight: 700; font-size: 30px; line-height: 1.02; color: #F4ECDF">Dessine ton<br><span style="font-style: italic; color: #B5703A">premier cœur.</span></h2>
+        <div style="border: 2px dashed #8FB8A8; border-radius: 999px; padding: 8px 16px; font-size: 13px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #8FB8A8">Sam. 19 déc. · 10 h</div>
+        <p style="margin: 0; font-size: 15px; line-height: 1.45">1 h 30 au comptoir.<br>8 places · 25&nbsp;€ par personne.</p>
+        <a href="#" tabindex="-1" style="display: inline-block; background: #9A5B2B; color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 16px; padding: 15px 26px; border-radius: 999px">Je réserve ma place</a>
+      </div>
+    </div>
+  </div>
+
+  <div style="position: relative; padding: 44px 20px 0; display: flex; flex-direction: column; align-items: center; gap: 24px">
+    <div style="display: none; position: absolute; right: -80px; top: 20px; width: 130px; height: 130px; border-radius: 50%; overflow: hidden; background: #B5703A"><img src="assets/bb85936892f842c35e8433998dfacb8e.webp" alt="" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+    <div style="display: flex; flex-direction: column; gap: 8px; align-items: center; text-align: center">
+      <p style="margin: 0; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 700; color: #9A5B2B">Le menu de Noël</p>
+      <h2 style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100, 'opsz' 144; font-weight: 700; font-size: 38px; line-height: 1.02; color: #1F3A4D; text-align: center">Choisis<br><span style="font-style: italic; color: #B5703A">ta douceur.</span></h2>
+    </div>
+    <div style="display: flex; justify-content: center; gap: 10px">
+      <div style="width: 100px; display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center">
+      <div style="width: 92px; height: 92px; border-radius: 50%; overflow: hidden; background: #B5703A; border: 5px solid #FFFFFF; box-shadow: 0 10px 22px rgba(42,30,23,0.18)"><img src="assets/256a3575cadc84659af2c109ff1d7ece.webp" alt="Chocolat chaud à la cannelle" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+      <p style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100; font-weight: 700; font-size: 15px; line-height: 1.1; color: #1F3A4D">Chocolat cannelle</p>
+      <span style="background: #1F3A4D; color: #F4ECDF; border-radius: 999px; padding: 4px 12px; font-size: 13px; font-weight: 700">4,50 €</span></div>
+      <div style="width: 100px; display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center">
+      <div style="width: 92px; height: 92px; border-radius: 50%; overflow: hidden; background: #B5703A; border: 5px solid #FFFFFF; box-shadow: 0 10px 22px rgba(42,30,23,0.18)"><img src="assets/3bfadf189879f0577b82b3154bbd8339.webp" alt="Latte au pain d'épices" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+      <p style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100; font-weight: 700; font-size: 15px; line-height: 1.1; color: #1F3A4D">Latte pain d'épices</p>
+      <span style="background: #1F3A4D; color: #F4ECDF; border-radius: 999px; padding: 4px 12px; font-size: 13px; font-weight: 700">4,80 €</span></div>
+      <div style="width: 100px; display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center">
+      <div style="width: 92px; height: 92px; border-radius: 50%; overflow: hidden; background: #B5703A; border: 5px solid #FFFFFF; box-shadow: 0 10px 22px rgba(42,30,23,0.18)"><img src="assets/926a4a21e86a4df28345d5291393f09b.webp" alt="Croissants pralinés" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+      <p style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100; font-weight: 700; font-size: 15px; line-height: 1.1; color: #1F3A4D">Croissant praliné</p>
+      <span style="background: #1F3A4D; color: #F4ECDF; border-radius: 999px; padding: 4px 12px; font-size: 13px; font-weight: 700">3,20 €</span></div>
+    </div>
+    <a href="#" tabindex="-1" style="font-weight: 700; font-size: 15px; color: #9A5B2B">Voir toute la carte →</a>
+  </div>
+
+  <div style="position: relative; padding: 44px 20px 44px; display: flex; flex-direction: column; gap: 16px">
+    <div style="display: none; position: absolute; left: -80px; bottom: 40px; width: 120px; height: 120px; border-radius: 50%; overflow: hidden; background: #B5703A"><img src="assets/d0b75fce60420de4f9e0a3398b281542.webp" alt="" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+    <div style="display: flex; flex-direction: column; gap: 8px; align-items: center; text-align: center; margin-bottom: 8px">
+      <p style="margin: 0; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 700; color: #9A5B2B">Ce qu'ils en disent</p>
+      <h2 style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100, 'opsz' 144; font-weight: 700; font-size: 38px; line-height: 1.02; color: #1F3A4D; text-align: center">Le quai<br><span style="font-style: italic; color: #B5703A">a parlé.</span></h2>
+    </div>
+    <div style="position: relative; align-self: flex-start; max-width: 100%; background: #FFFFFF; border-radius: 28px; padding: 20px 22px; display: flex; gap: 14px; align-items: flex-start; box-shadow: 0 6px 16px rgba(42,30,23,0.06)">
+      <div style="width: 48px; height: 48px; border-radius: 50%; background: #9A5B2B; color: #F4ECDF; display: flex; align-items: center; justify-content: center; font-family: 'Fraunces', Georgia, serif; font-weight: 700; font-size: 18px; flex-shrink: 0">C</div>
+      <div style="display: flex; flex-direction: column; gap: 4px">
+        <span style="color: #B5703A; font-size: 16px; letter-spacing: 2px">★★★★★</span>
+        <p style="margin: 0; font-size: 15px; line-height: 1.45; color: #2A1E17">« Le Yirgacheffe en V60, c'est mon nouveau rituel. »</p>
+        <p style="margin: 0; font-size: 13px; font-weight: 700; color: #1F3A4D">Camille, habituée du samedi</p>
+      </div></div>
+    <div style="position: relative; align-self: flex-end; max-width: 100%; background: #FFFFFF; border-radius: 28px; padding: 20px 22px; display: flex; gap: 14px; align-items: flex-start; box-shadow: 0 6px 16px rgba(42,30,23,0.06)">
+      <div style="width: 48px; height: 48px; border-radius: 50%; background: #1F3A4D; color: #F4ECDF; display: flex; align-items: center; justify-content: center; font-family: 'Fraunces', Georgia, serif; font-weight: 700; font-size: 18px; flex-shrink: 0">K</div>
+      <div style="display: flex; flex-direction: column; gap: 4px">
+        <span style="color: #B5703A; font-size: 16px; letter-spacing: 2px">★★★★★</span>
+        <p style="margin: 0; font-size: 15px; line-height: 1.45; color: #2A1E17">« Meilleur flat white de Conflans. Et on te reconnaît. »</p>
+        <p style="margin: 0; font-size: 13px; font-weight: 700; color: #1F3A4D">Karim, voisin du quai</p>
+      </div></div>
+    <div style="position: relative; align-self: flex-start; max-width: 100%; background: #FFFFFF; border-radius: 28px; padding: 20px 22px; display: flex; gap: 14px; align-items: flex-start; box-shadow: 0 6px 16px rgba(42,30,23,0.06)">
+      <div style="width: 48px; height: 48px; border-radius: 50%; background: #2A1E17; color: #F4ECDF; display: flex; align-items: center; justify-content: center; font-family: 'Fraunces', Georgia, serif; font-weight: 700; font-size: 18px; flex-shrink: 0">L</div>
+      <div style="display: flex; flex-direction: column; gap: 4px">
+        <span style="color: #B5703A; font-size: 16px; letter-spacing: 2px">★★★★★</span>
+        <p style="margin: 0; font-size: 15px; line-height: 1.45; color: #2A1E17">« Mon cœur ressemble à une tulipe. J'y retourne. »</p>
+        <p style="margin: 0; font-size: 13px; font-weight: 700; color: #1F3A4D">Léa, venue pour l'atelier</p>
+      </div></div>
+  </div>
+
+  <svg width="100%" height="36" viewBox="0 0 600 36" preserveAspectRatio="none" aria-hidden="true" style="display: block; margin-top: -1px; background: #1F3A4D"><path d="M0 0 H600 V14 C540 34 480 34 420 18 C360 2 300 2 240 18 C180 34 120 34 60 18 C36 12 18 10 0 14 Z" fill="#F4ECDF"></path></svg>
+  <div style="flex-grow: 1; background: #1F3A4D; color: #F4ECDF; padding: 32px 20px 40px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; text-align: center; font-size: 12px; line-height: 1.5">
+    <div style="display: flex; gap: 20px; margin-bottom: 4px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F4ECDF" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.6" fill="#F4ECDF"></circle></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F4ECDF" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"></path></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F4ECDF" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"></path><path d="M14 3c0 3 2 5 5 5"></path></svg></div>
+    <p style="margin: 0">Batelier · 8 quai des Mariniers, 78700 Conflans-Sainte-Honorine</p>
+    <p style="margin: 0">Tu reçois cet email parce que tu fais partie de l'équipage Batelier.<br><a href="#" tabindex="-1" style="color: #F4ECDF">Se désinscrire</a> · Concept, projet personnel</p>
+    <p style="margin: 0; color: #8FB8A8">Photos : Hannah Busing, Zoshua Colah, SarahCreates, Wenceslao Moya, Rachael Gorjestani, Jonas Jacobsson, Sergio Arze, Matthew Feeney, Maria Kovalets, Gustavo Sánchez (Unsplash) et Mockupbee (Pexels)</p>
+  </div>
+</div></div></div>
+        <figcaption class="sr">Email newsletter, version téléphone, en entier</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="sys" aria-labelledby="h-sys">
+  <div class="wrap">
+    <div class="intro">
+      <div><p class="kick">Les coulisses</p><h2 id="h-sys">Un seul gabarit<br><em style="color:var(--caramel)">pour les trois.</em></h2></div>
+      <p>Mêmes couleurs, mêmes typos, mêmes espacements&nbsp;: chaque email a son caractère, mais on reconnaît Batelier au premier coup d’œil.</p>
+    </div>
+    <ul class="sw"><li><b style="background:#1F3A4D"></b><strong>Bleu Seine</strong><span>La structure&nbsp;: hero, panneaux, pied de mail</span><code>#1F3A4D</code></li><li><b style="background:#F4ECDF"></b><strong>Crème</strong><span>Le fond de lecture</span><code>#F4ECDF</code></li><li><b style="background:#FFFFFF"></b><strong>Blanc</strong><span>Les cartes produit</span><code>#FFFFFF</code></li><li><b style="background:#9A5B2B"></b><strong>Caramel foncé</strong><span>Les boutons et les étiquettes</span><code>#9A5B2B</code></li><li><b style="background:#B5703A"></b><strong>Caramel</strong><span>Les titres en italique</span><code>#B5703A</code></li><li><b style="background:#2A1E17"></b><strong>Encre café</strong><span>Le texte, le bloc atelier</span><code>#2A1E17</code></li><li><b style="background:#8FB8A8"></b><strong>Vert d’eau</strong><span>Les petits accents seulement</span><code>#8FB8A8</code></li></ul>
+    <div class="rules">
+      <div class="rule"><p class="aa">Fraunces <em>italique</em></p><h3 style="margin-top:18px">Les titres</h3><p>Une serif ronde et chaleureuse, avec la deuxième ligne en italique caramel.</p></div>
+      <div class="rule"><p class="sans">DM Sans</p><h3 style="margin-top:22px">Le texte</h3><p>Lisible en petit, sur tous les écrans, avec des phrases courtes.</p></div>
+      <div class="rule"><h3>Les espacements</h3><dl><dt>Largeur</dt><dd>600&nbsp;px ordinateur, 375&nbsp;px téléphone</dd><dt>Marges</dt><dd>40&nbsp;px, 20&nbsp;px sur téléphone</dd><dt>Sections</dt><dd>56&nbsp;px entre chaque bloc</dd><dt>Cartes</dt><dd>32&nbsp;px à l’intérieur</dd></dl></div>
+    </div>
+  </div>
+</section>
+<section class="end" aria-labelledby="h-end">
+  <div class="wrap">
+    <p class="kick">Terminus · Contact</p>
+    <h2 id="h-end">Et si on parlait<br><em>de ton projet&nbsp;?</em></h2>
+    <div class="contact">
+      <img src="assets/flavien.webp" alt="Portrait de Flavien" width="128" height="128">
+      <div class="who"><strong>Flavien</strong><span>Web designer · Développeur</span><a href="https://www.instagram.com/frstudio78/">@frstudio78</a></div>
+      <ol class="steps"><li><b>1</b>Tu m’écris en message privé</li><li><b>2</b>On échange sur ton projet</li><li><b>3</b>Je te propose un devis</li></ol>
+      <a class="cta" href="https://ig.me/m/frstudio78">Écris-moi en message privé<svg width="34" height="18" viewBox="0 0 34 18" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9h29M24 2l7 7-7 7"/></svg></a>
+    </div>
+  </div>
+  <div class="water">
+    <svg class="wave" viewBox="0 0 1440 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20 C 120 4 240 4 360 20 S 600 36 720 20 S 960 4 1080 20 S 1320 36 1440 20" fill="none" stroke="currentColor" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg>
+    <svg class="boat" viewBox="40 60 120 70" aria-hidden="true"><path d="M86 84 C82 78 90 74 86 68 M94 84 C90 78 98 74 94 68" fill="none" stroke="#B5703A" stroke-width="5" stroke-linecap="round"/><rect x="86" y="88" width="9" height="16" fill="#F4ECDF"/><rect x="112" y="92" width="26" height="14" rx="2" fill="#F4ECDF"/><path d="M50 106 H152 L144 122 H60 Z" fill="#F4ECDF"/></svg>
+    <div class="wrap foot">
+      <p>Projet fictif, réalisé pour le portfolio. Photos libres de droits&nbsp;: Unsplash (Matthew Feeney, Jonas Jacobsson, Hannah Busing, Sergio Arze, Wenceslao Moya, Dilip Poddar, Dmytro Korobka, Zoshua Colah, SarahCreates, Rachael Gorjestani, Maria Kovalets, Gustavo Sánchez) et Pexels (Mockupbee).</p>
+      <p class="tag">Batelier · Concept, projet personnel</p>
+    </div>
+  </div>
+</section>
+</main>
+<script>
+{
+const fits=[...document.querySelectorAll('.fit')];
+function fit(){
+  for(const f of fits){
+    const w=+f.dataset.w, m=f.firstElementChild;
+    if(!f.offsetParent) continue;
+    m.style.width=w+'px';
+    const s=Math.min(window.innerWidth<=640 && w===375 ? 1.2 : 1, f.clientWidth/w);
+    m.style.transform=s===1?'':'scale('+s+')';
+    f.style.height=s===1?'':(m.offsetHeight*s)+'px';
+  }
+}
+const narrow=window.matchMedia('(max-width:760px)');
+function setView(stage,v){
+  stage.dataset.view=v;
+  stage.closest('.stop').querySelectorAll('.switch button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v?'true':'false'));
+  fit();
+}
+document.querySelectorAll('.stop').forEach(s=>{
+  const st=s.querySelector('.stage');
+  if(narrow.matches) setView(st,'m');
+  s.querySelectorAll('.switch button').forEach(b=>b.addEventListener('click',()=>setView(st,b.dataset.v)));
+});
+const ro=new ResizeObserver(fit); fits.forEach(f=>ro.observe(f));
+window.addEventListener('load',fit); document.fonts&&document.fonts.ready.then(fit); fit();
+}
+</script>
+</body>
+</html>
